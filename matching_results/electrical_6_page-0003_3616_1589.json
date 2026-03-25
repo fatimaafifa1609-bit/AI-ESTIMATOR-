@@ -1,0 +1,17 @@
+{
+  "crop_id": "electrical_6_page-0003_3616_1589",
+  "image_name": "electrical_6_page-0003.jpg",
+  "yolo_label": "Occupancy Sensor",
+  "matched_class": "QUADRUPLEX_RECEPTACLE_7_18_AFF_UNO",
+  "final_label": "QUADRUPLEX_RECEPTACLE_7_18_AFF_UNO",
+  "status": "low_conf",
+  "best_score": 0.5274,
+  "variant_used": "binary",
+  "bbox": [
+    3606,
+    1575,
+    3627,
+    1603
+  ],
+  "yolo_conf": 0.05392177402973175
+}

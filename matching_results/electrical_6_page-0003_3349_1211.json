@@ -1,0 +1,17 @@
+{
+  "crop_id": "electrical_6_page-0003_3349_1211",
+  "image_name": "electrical_6_page-0003.jpg",
+  "yolo_label": "Occupancy Sensor",
+  "matched_class": "LIGHTING_FIXTURE",
+  "final_label": "LIGHTING_FIXTURE",
+  "status": "verified",
+  "best_score": 0.6281,
+  "variant_used": "clahe",
+  "bbox": [
+    3334,
+    1202,
+    3363,
+    1221
+  ],
+  "yolo_conf": 0.03627579286694527
+}

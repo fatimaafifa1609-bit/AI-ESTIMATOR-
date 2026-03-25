@@ -1,0 +1,17 @@
+{
+  "crop_id": "electrical_6_page-0003_4599_1519",
+  "image_name": "electrical_6_page-0003.jpg",
+  "yolo_label": "Wall Switch",
+  "matched_class": "LIGHTING_FIXTURE",
+  "final_label": "LIGHTING_FIXTURE",
+  "status": "verified",
+  "best_score": 0.6595,
+  "variant_used": "gray",
+  "bbox": [
+    4585,
+    1506,
+    4612,
+    1532
+  ],
+  "yolo_conf": 0.012544766999781132
+}

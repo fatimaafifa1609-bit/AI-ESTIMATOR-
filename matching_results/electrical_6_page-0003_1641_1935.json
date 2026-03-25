@@ -1,0 +1,17 @@
+{
+  "crop_id": "electrical_6_page-0003_1641_1935",
+  "image_name": "electrical_6_page-0003.jpg",
+  "yolo_label": "Duplex Receptacle",
+  "matched_class": "SAFETY_SWITCH_POLES_NOTED_F_INDICATES_Ocd_07C_ONOtD",
+  "final_label": "SAFETY_SWITCH_POLES_NOTED_F_INDICATES_Ocd_07C_ONOtD",
+  "status": "low_conf",
+  "best_score": 0.5446,
+  "variant_used": "clahe",
+  "bbox": [
+    1626,
+    1917,
+    1655,
+    1952
+  ],
+  "yolo_conf": 0.01917353644967079
+}

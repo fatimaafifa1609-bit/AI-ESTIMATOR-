@@ -1,0 +1,17 @@
+{
+  "crop_id": "electrical_6_page-0003_446_2613",
+  "image_name": "electrical_6_page-0003.jpg",
+  "yolo_label": "Smoke Detector",
+  "matched_class": "LIGHTING_FIXTURE",
+  "final_label": "LIGHTING_FIXTURE",
+  "status": "verified",
+  "best_score": 0.7805,
+  "variant_used": "clahe",
+  "bbox": [
+    429,
+    2589,
+    463,
+    2638
+  ],
+  "yolo_conf": 0.053413961082696915
+}

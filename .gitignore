@@ -17,6 +17,11 @@ test*
 *.out
 
 models/*
-
+*.pth
+*.pt
 # Sphinx documentation
 docs/*/_build/
+
+
+# Virtual environment
+venv/

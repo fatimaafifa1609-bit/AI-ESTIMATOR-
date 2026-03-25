@@ -1,0 +1,17 @@
+{
+  "crop_id": "electrical_6_page-0003_4322_2714",
+  "image_name": "electrical_6_page-0003.jpg",
+  "yolo_label": "Motor",
+  "matched_class": "LIGHTING_FIXTURE",
+  "final_label": "REJECTED",
+  "status": "rejected",
+  "best_score": 0.3379,
+  "variant_used": "gray",
+  "bbox": [
+    4293,
+    2689,
+    4351,
+    2739
+  ],
+  "yolo_conf": 0.06561606377363205
+}

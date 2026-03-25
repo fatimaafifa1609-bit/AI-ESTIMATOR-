@@ -1,0 +1,17 @@
+{
+  "crop_id": "electrical_6_page-0003_3966_1255",
+  "image_name": "electrical_6_page-0003.jpg",
+  "yolo_label": "Wall Switch",
+  "matched_class": "DATA_OR_TELEPHONE_OUTLET",
+  "final_label": "DATA_OR_TELEPHONE_OUTLET",
+  "status": "low_conf",
+  "best_score": 0.4494,
+  "variant_used": "gray",
+  "bbox": [
+    3939,
+    1246,
+    3994,
+    1263
+  ],
+  "yolo_conf": 0.01591111719608307
+}

@@ -1,0 +1,17 @@
+{
+  "crop_id": "electrical_6_page-0003_3221_1945",
+  "image_name": "electrical_6_page-0003.jpg",
+  "yolo_label": "Roll Up Door Push Button",
+  "matched_class": "SAFETY_SWITCH_POLES_NOTED_F_INDICATES_Ocd_07C_ONOtD",
+  "final_label": "SAFETY_SWITCH_POLES_NOTED_F_INDICATES_Ocd_07C_ONOtD",
+  "status": "low_conf",
+  "best_score": 0.4224,
+  "variant_used": "clahe",
+  "bbox": [
+    3212,
+    1920,
+    3230,
+    1970
+  ],
+  "yolo_conf": 0.039909351617097855
+}

@@ -1,0 +1,17 @@
+{
+  "crop_id": "electrical_6_page-0003_4714_2424",
+  "image_name": "electrical_6_page-0003.jpg",
+  "yolo_label": "Quad Receptacle",
+  "matched_class": "QUADRUPLEX_RECEPTACLE_7_18_AFF_UNO",
+  "final_label": "QUADRUPLEX_RECEPTACLE_7_18_AFF_UNO",
+  "status": "verified",
+  "best_score": 0.5935,
+  "variant_used": "clahe",
+  "bbox": [
+    4702,
+    2407,
+    4726,
+    2442
+  ],
+  "yolo_conf": 0.039342109113931656
+}

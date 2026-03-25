@@ -1,0 +1,17 @@
+{
+  "crop_id": "electrical_6_page-0003_2225_1117",
+  "image_name": "electrical_6_page-0003.jpg",
+  "yolo_label": "Quad Receptacle",
+  "matched_class": "ILLUMINED_EXIT_SIGN__EMERGENCY_LIGHT_COMBO_WALL__CEILING",
+  "final_label": "ILLUMINED_EXIT_SIGN__EMERGENCY_LIGHT_COMBO_WALL__CEILING",
+  "status": "verified",
+  "best_score": 0.7344,
+  "variant_used": "binary",
+  "bbox": [
+    2199,
+    1101,
+    2251,
+    1133
+  ],
+  "yolo_conf": 0.5031270384788513
+}

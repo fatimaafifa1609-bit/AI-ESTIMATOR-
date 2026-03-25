@@ -1,0 +1,17 @@
+{
+  "crop_id": "electrical_6_page-0003_3043_2544",
+  "image_name": "electrical_6_page-0003.jpg",
+  "yolo_label": "Disconnect Switch",
+  "matched_class": "WALL_MOUNT_JUNCTION_BOX___18_AFF_UNO_OR_CABINET_MOUNT_IUNCTION_Rox",
+  "final_label": "WALL_MOUNT_JUNCTION_BOX___18_AFF_UNO_OR_CABINET_MOUNT_IUNCTION_Rox",
+  "status": "verified",
+  "best_score": 0.6065,
+  "variant_used": "binary",
+  "bbox": [
+    3024,
+    2535,
+    3063,
+    2553
+  ],
+  "yolo_conf": 0.018657956272363663
+}

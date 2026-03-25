@@ -1,0 +1,17 @@
+{
+  "crop_id": "electrical_6_page-0003_1223_2034",
+  "image_name": "electrical_6_page-0003.jpg",
+  "yolo_label": "Disconnect Switch",
+  "matched_class": "LIGHTING_FIXTURE",
+  "final_label": "REJECTED",
+  "status": "rejected",
+  "best_score": 0.3629,
+  "variant_used": "gray",
+  "bbox": [
+    1201,
+    2000,
+    1244,
+    2068
+  ],
+  "yolo_conf": 0.018247680738568306
+}

@@ -1,0 +1,17 @@
+{
+  "crop_id": "electrical_6_page-0003_1217_2421",
+  "image_name": "electrical_6_page-0003.jpg",
+  "yolo_label": "Motor",
+  "matched_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+  "final_label": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+  "status": "verified",
+  "best_score": 0.5854,
+  "variant_used": "binary",
+  "bbox": [
+    1202,
+    2391,
+    1232,
+    2451
+  ],
+  "yolo_conf": 0.11832806468009949
+}

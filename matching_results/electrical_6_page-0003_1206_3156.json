@@ -1,0 +1,17 @@
+{
+  "crop_id": "electrical_6_page-0003_1206_3156",
+  "image_name": "electrical_6_page-0003.jpg",
+  "yolo_label": "Lightning Fixture",
+  "matched_class": "WALL_MOUNT_JUNCTION_BOX___18_AFF_UNO_OR_CABINET_MOUNT_IUNCTION_Rox",
+  "final_label": "WALL_MOUNT_JUNCTION_BOX___18_AFF_UNO_OR_CABINET_MOUNT_IUNCTION_Rox",
+  "status": "verified",
+  "best_score": 0.6534,
+  "variant_used": "gray",
+  "bbox": [
+    1201,
+    3139,
+    1212,
+    3173
+  ],
+  "yolo_conf": 0.02433227188885212
+}

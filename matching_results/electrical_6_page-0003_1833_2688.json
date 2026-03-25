@@ -1,0 +1,17 @@
+{
+  "crop_id": "electrical_6_page-0003_1833_2688",
+  "image_name": "electrical_6_page-0003.jpg",
+  "yolo_label": "Occupancy Sensor",
+  "matched_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+  "final_label": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+  "status": "verified",
+  "best_score": 0.667,
+  "variant_used": "gray",
+  "bbox": [
+    1814,
+    2663,
+    1853,
+    2714
+  ],
+  "yolo_conf": 0.021781831979751587
+}

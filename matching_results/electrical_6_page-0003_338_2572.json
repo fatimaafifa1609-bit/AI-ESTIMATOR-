@@ -1,0 +1,17 @@
+{
+  "crop_id": "electrical_6_page-0003_338_2572",
+  "image_name": "electrical_6_page-0003.jpg",
+  "yolo_label": "Power Panel",
+  "matched_class": "SAFETY_SWITCH_POLES_NOTED_F_INDICATES_Ocd_07C_ONOtD",
+  "final_label": "SAFETY_SWITCH_POLES_NOTED_F_INDICATES_Ocd_07C_ONOtD",
+  "status": "verified",
+  "best_score": 0.7361,
+  "variant_used": "clahe",
+  "bbox": [
+    326,
+    2543,
+    349,
+    2601
+  ],
+  "yolo_conf": 0.021676871925592422
+}

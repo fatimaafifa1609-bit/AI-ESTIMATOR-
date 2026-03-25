@@ -1,0 +1,36 @@
+pipeline:
+  dpi: 400
+  tile_size: 640
+  tile_overlap: 64
+
+yolo:
+  weights: models/yolo_blueprints.pt
+  confidence_threshold: 0.15
+  nms_iou_threshold: 0.45
+  input_size: 640
+
+upscaling:
+  target_size: 224          # DINOv2 native resolution
+  tiny_threshold: 32        # Use Real-ESRGAN below this pixel dimension
+  method_tiny: "realesrgan_anime"
+  method_medium: "lanczos"
+
+dinov2:
+  model: "dinov2_vits14"    # or dinov2_vitb14 for higher accuracy
+  weights: models/dinov2_finetuned.pth
+  embedding_dim: 384        # ViT-S/14; use 768 for ViT-B/14
+  batch_size: 64
+
+matching:
+  top_k: 5
+  verified_threshold: 0.82
+  review_threshold: 0.65
+  min_top1_top2_gap: 0.05
+
+paths:
+  upscaled_crops: data/upscaled_crops/
+  matching_results: data/matching_results/
+  annotated_output: data/annotated_output/
+  reference_symbols: data/reference_symbols/
+  faiss_index: models/reference_index.faiss
+  reference_metadata: models/reference_metadata.json

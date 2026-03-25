@@ -1,0 +1,17 @@
+{
+  "crop_id": "electrical_6_page-0003_3642_2543",
+  "image_name": "electrical_6_page-0003.jpg",
+  "yolo_label": "Lightning Fixture",
+  "matched_class": "SAFETY_SWITCH_POLES_NOTED_F_INDICATES_Ocd_07C_ONOtD",
+  "final_label": "SAFETY_SWITCH_POLES_NOTED_F_INDICATES_Ocd_07C_ONOtD",
+  "status": "verified",
+  "best_score": 0.7291,
+  "variant_used": "clahe",
+  "bbox": [
+    3632,
+    2514,
+    3653,
+    2572
+  ],
+  "yolo_conf": 0.04583435878157616
+}

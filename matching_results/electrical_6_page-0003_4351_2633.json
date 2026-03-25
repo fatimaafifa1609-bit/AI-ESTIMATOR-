@@ -1,0 +1,17 @@
+{
+  "crop_id": "electrical_6_page-0003_4351_2633",
+  "image_name": "electrical_6_page-0003.jpg",
+  "yolo_label": "Wall Switch",
+  "matched_class": "WALL_MOUNT_JUNCTION_BOX___18_AFF_UNO_OR_CABINET_MOUNT_IUNCTION_Rox",
+  "final_label": "WALL_MOUNT_JUNCTION_BOX___18_AFF_UNO_OR_CABINET_MOUNT_IUNCTION_Rox",
+  "status": "low_conf",
+  "best_score": 0.5335,
+  "variant_used": "binary",
+  "bbox": [
+    4346,
+    2607,
+    4356,
+    2660
+  ],
+  "yolo_conf": 0.024948950856924057
+}

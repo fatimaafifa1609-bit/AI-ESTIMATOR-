@@ -1,0 +1,17 @@
+{
+  "crop_id": "electrical_6_page-0003_4253_804",
+  "image_name": "electrical_6_page-0003.jpg",
+  "yolo_label": "Wall Switch",
+  "matched_class": "SAFETY_SWITCH_POLES_NOTED_F_INDICATES_Ocd_07C_ONOtD",
+  "final_label": "REJECTED",
+  "status": "rejected",
+  "best_score": 0.3734,
+  "variant_used": "binary",
+  "bbox": [
+    4237,
+    796,
+    4268,
+    812
+  ],
+  "yolo_conf": 0.09997716546058655
+}

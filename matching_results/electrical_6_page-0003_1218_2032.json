@@ -1,0 +1,17 @@
+{
+  "crop_id": "electrical_6_page-0003_1218_2032",
+  "image_name": "electrical_6_page-0003.jpg",
+  "yolo_label": "Duct Somke Detector",
+  "matched_class": "LIGHTING_FIXTURE",
+  "final_label": "LIGHTING_FIXTURE",
+  "status": "low_conf",
+  "best_score": 0.4582,
+  "variant_used": "gray",
+  "bbox": [
+    1201,
+    2003,
+    1235,
+    2061
+  ],
+  "yolo_conf": 0.02912863902747631
+}

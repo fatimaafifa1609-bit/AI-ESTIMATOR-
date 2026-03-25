@@ -1,0 +1,17 @@
+{
+  "crop_id": "electrical_6_page-0003_4274_704",
+  "image_name": "electrical_6_page-0003.jpg",
+  "yolo_label": "Power Panel",
+  "matched_class": "DATA_OR_TELEPHONE_OUTLET",
+  "final_label": "DATA_OR_TELEPHONE_OUTLET",
+  "status": "verified",
+  "best_score": 0.6033,
+  "variant_used": "gray",
+  "bbox": [
+    4192,
+    659,
+    4355,
+    749
+  ],
+  "yolo_conf": 0.016258077695965767
+}

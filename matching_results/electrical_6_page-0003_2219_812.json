@@ -1,0 +1,17 @@
+{
+  "crop_id": "electrical_6_page-0003_2219_812",
+  "image_name": "electrical_6_page-0003.jpg",
+  "yolo_label": "Lightning Fixture",
+  "matched_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+  "final_label": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+  "status": "verified",
+  "best_score": 0.8643,
+  "variant_used": "binary",
+  "bbox": [
+    2207,
+    797,
+    2232,
+    827
+  ],
+  "yolo_conf": 0.013553960248827934
+}

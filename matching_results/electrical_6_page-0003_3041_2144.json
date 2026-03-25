@@ -1,0 +1,17 @@
+{
+  "crop_id": "electrical_6_page-0003_3041_2144",
+  "image_name": "electrical_6_page-0003.jpg",
+  "yolo_label": "Data Outlet",
+  "matched_class": "WALL_MOUNTED_SWITCH_LETTER_INDICATES_TYPE_SINGLE_POLE",
+  "final_label": "WALL_MOUNTED_SWITCH_LETTER_INDICATES_TYPE_SINGLE_POLE",
+  "status": "low_conf",
+  "best_score": 0.5253,
+  "variant_used": "binary",
+  "bbox": [
+    3029,
+    2129,
+    3053,
+    2158
+  ],
+  "yolo_conf": 0.014649145305156708
+}

@@ -1,0 +1,17 @@
+{
+  "crop_id": "electrical_6_page-0003_3133_1929",
+  "image_name": "electrical_6_page-0003.jpg",
+  "yolo_label": "Home Run Panel",
+  "matched_class": "WALL_MOUNT_JUNCTION_BOX___18_AFF_UNO_OR_CABINET_MOUNT_IUNCTION_Rox",
+  "final_label": "WALL_MOUNT_JUNCTION_BOX___18_AFF_UNO_OR_CABINET_MOUNT_IUNCTION_Rox",
+  "status": "verified",
+  "best_score": 0.5691,
+  "variant_used": "gray",
+  "bbox": [
+    3112,
+    1905,
+    3153,
+    1952
+  ],
+  "yolo_conf": 0.04204414784908295
+}

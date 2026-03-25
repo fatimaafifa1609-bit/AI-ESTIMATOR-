@@ -1,0 +1,17 @@
+{
+  "crop_id": "electrical_6_page-0003_348_2065",
+  "image_name": "electrical_6_page-0003.jpg",
+  "yolo_label": "Lightning Fixture",
+  "matched_class": "WALL_MOUNTED_SWITCH_LETTER_INDICATES_TYPE_SINGLE_POLE",
+  "final_label": "WALL_MOUNTED_SWITCH_LETTER_INDICATES_TYPE_SINGLE_POLE",
+  "status": "verified",
+  "best_score": 0.61,
+  "variant_used": "binary",
+  "bbox": [
+    326,
+    2041,
+    370,
+    2088
+  ],
+  "yolo_conf": 0.02602577768266201
+}

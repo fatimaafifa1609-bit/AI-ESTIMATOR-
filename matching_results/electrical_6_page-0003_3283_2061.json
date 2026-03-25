@@ -1,0 +1,17 @@
+{
+  "crop_id": "electrical_6_page-0003_3283_2061",
+  "image_name": "electrical_6_page-0003.jpg",
+  "yolo_label": "Floor Mounted Duplex Receptacle",
+  "matched_class": "ILLUMINED_EXIT_SIGN__EMERGENCY_LIGHT_COMBO_WALL__CEILING",
+  "final_label": "ILLUMINED_EXIT_SIGN__EMERGENCY_LIGHT_COMBO_WALL__CEILING",
+  "status": "low_conf",
+  "best_score": 0.4685,
+  "variant_used": "gray",
+  "bbox": [
+    3274,
+    2045,
+    3292,
+    2077
+  ],
+  "yolo_conf": 0.025555238127708435
+}

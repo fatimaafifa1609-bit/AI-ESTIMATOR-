@@ -1,0 +1,17 @@
+{
+  "crop_id": "electrical_6_page-0003_3612_1022",
+  "image_name": "electrical_6_page-0003.jpg",
+  "yolo_label": "Roll Up Door Push Button",
+  "matched_class": "LIGHTING_FIXTURE",
+  "final_label": "LIGHTING_FIXTURE",
+  "status": "verified",
+  "best_score": 0.8249,
+  "variant_used": "clahe",
+  "bbox": [
+    3605,
+    1006,
+    3618,
+    1039
+  ],
+  "yolo_conf": 0.15196242928504944
+}

@@ -1,0 +1,17 @@
+{
+  "crop_id": "electrical_6_page-0003_4598_1505",
+  "image_name": "electrical_6_page-0003.jpg",
+  "yolo_label": "Wall Switch",
+  "matched_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+  "final_label": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+  "status": "verified",
+  "best_score": 0.8674,
+  "variant_used": "clahe",
+  "bbox": [
+    4586,
+    1497,
+    4609,
+    1512
+  ],
+  "yolo_conf": 0.02413003519177437
+}

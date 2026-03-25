@@ -1,0 +1,17 @@
+{
+  "crop_id": "electrical_6_page-0003_2526_1106",
+  "image_name": "electrical_6_page-0003.jpg",
+  "yolo_label": "Duplex Receptacle",
+  "matched_class": "DATA_OR_TELEPHONE_OUTLET",
+  "final_label": "DATA_OR_TELEPHONE_OUTLET",
+  "status": "low_conf",
+  "best_score": 0.5034,
+  "variant_used": "binary",
+  "bbox": [
+    2515,
+    1099,
+    2536,
+    1113
+  ],
+  "yolo_conf": 0.011626888066530228
+}

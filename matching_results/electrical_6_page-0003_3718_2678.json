@@ -1,0 +1,17 @@
+{
+  "crop_id": "electrical_6_page-0003_3718_2678",
+  "image_name": "electrical_6_page-0003.jpg",
+  "yolo_label": "Disconnect Switch",
+  "matched_class": "LIGHTING_FIXTURE",
+  "final_label": "LIGHTING_FIXTURE",
+  "status": "low_conf",
+  "best_score": 0.4416,
+  "variant_used": "clahe",
+  "bbox": [
+    3636,
+    2638,
+    3801,
+    2718
+  ],
+  "yolo_conf": 0.018214216455817223
+}

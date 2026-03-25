@@ -1,0 +1,17 @@
+{
+  "crop_id": "electrical_6_page-0003_4348_2632",
+  "image_name": "electrical_6_page-0003.jpg",
+  "yolo_label": "Duplex Receptacle",
+  "matched_class": "ILLUMINED_EXIT_SIGN__EMERGENCY_LIGHT_COMBO_WALL__CEILING",
+  "final_label": "ILLUMINED_EXIT_SIGN__EMERGENCY_LIGHT_COMBO_WALL__CEILING",
+  "status": "low_conf",
+  "best_score": 0.5498,
+  "variant_used": "clahe",
+  "bbox": [
+    4339,
+    2600,
+    4356,
+    2664
+  ],
+  "yolo_conf": 0.021636348217725754
+}

@@ -1,0 +1,17 @@
+{
+  "crop_id": "electrical_6_page-0003_4241_1818",
+  "image_name": "electrical_6_page-0003.jpg",
+  "yolo_label": "Floor Mounted Duplex Receptacle",
+  "matched_class": "SPECIAL_PURPOSE_RECEPIACLE",
+  "final_label": "SPECIAL_PURPOSE_RECEPIACLE",
+  "status": "low_conf",
+  "best_score": 0.4359,
+  "variant_used": "binary",
+  "bbox": [
+    4230,
+    1804,
+    4251,
+    1833
+  ],
+  "yolo_conf": 0.0375102274119854
+}

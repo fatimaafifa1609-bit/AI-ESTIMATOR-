@@ -1,0 +1,17 @@
+{
+  "crop_id": "electrical_6_page-0003_515_818",
+  "image_name": "electrical_6_page-0003.jpg",
+  "yolo_label": "Wall Switch",
+  "matched_class": "SAFETY_SWITCH_POLES_NOTED_F_INDICATES_Ocd_07C_ONOtD",
+  "final_label": "SAFETY_SWITCH_POLES_NOTED_F_INDICATES_Ocd_07C_ONOtD",
+  "status": "low_conf",
+  "best_score": 0.5035,
+  "variant_used": "binary",
+  "bbox": [
+    501,
+    809,
+    529,
+    827
+  ],
+  "yolo_conf": 0.01799090951681137
+}

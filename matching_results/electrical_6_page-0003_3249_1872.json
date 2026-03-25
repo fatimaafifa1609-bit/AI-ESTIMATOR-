@@ -1,0 +1,17 @@
+{
+  "crop_id": "electrical_6_page-0003_3249_1872",
+  "image_name": "electrical_6_page-0003.jpg",
+  "yolo_label": "Junction Box",
+  "matched_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+  "final_label": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+  "status": "low_conf",
+  "best_score": 0.4513,
+  "variant_used": "clahe",
+  "bbox": [
+    3242,
+    1858,
+    3255,
+    1886
+  ],
+  "yolo_conf": 0.039203375577926636
+}

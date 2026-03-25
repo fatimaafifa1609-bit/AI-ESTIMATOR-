@@ -1,0 +1,4100 @@
+[
+  {
+    "file": "page_1_10117_1025.jpg",
+    "predicted_class": "WALL_MOUNTED_SWITCH_LETTER_INDICATES_TYPE_SINGLE_POLE",
+    "similarity_score": 0.8183,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_1_10198_1165.jpg",
+    "predicted_class": "RECESSED_DOWNLIGHT_FIXTURE_SOLID_FILL_INDICATES_NIGHT_L",
+    "similarity_score": 0.6079,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_1_10198_6095.jpg",
+    "predicted_class": "FIRE_ALARM_PANEL__ANNUNCIATOR_60_AFF",
+    "similarity_score": 0.6721,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_1_1122_6048.jpg",
+    "predicted_class": "TRANSFORMER",
+    "similarity_score": 0.7741,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_1_1354_3519.jpg",
+    "predicted_class": "SPECIAL_PURPOSE_RECEPIACLE__18_AFh_UNO_Lb_OUR_DcCcDTACCCi_Doin_D_connCCTiON_7_OinnCD_cuidniCUcD",
+    "similarity_score": 0.8654,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_1_1388_4096.jpg",
+    "predicted_class": "PANELBOARD_INDICATED_208120V_OR_240120V",
+    "similarity_score": 0.8967,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_1_1474_3607.jpg",
+    "predicted_class": "QUADRUPLEX_RECEPTACLE_7_18_AFF_UNO",
+    "similarity_score": 0.7517,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_1_1620_5009.jpg",
+    "predicted_class": "QUARD_RECEPTACLE00009",
+    "similarity_score": 0.7555,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_1_1983_5106.jpg",
+    "predicted_class": "TRANSFORMER",
+    "similarity_score": 0.8337,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_1_2035_3456.jpg",
+    "predicted_class": "WALL_MOUNTED_SWITCH_LETTER_INDICATES_TYPE_SINGLE_POLE",
+    "similarity_score": 0.7628,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_1_2051_5173.jpg",
+    "predicted_class": "TRANSFORMER001",
+    "similarity_score": 0.6811,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_1_2607_5162.jpg",
+    "predicted_class": "GFCI_7_GROUND_FAULT_INTERRUPTER_RECEPTACLE_18_AFF_UNO",
+    "similarity_score": 0.7724,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_1_3292_4364.jpg",
+    "predicted_class": "FIRE_ALARM_PANEL__ANNUNCIATOR_60_AFF",
+    "similarity_score": 0.8311,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_1_3324_1300.jpg",
+    "predicted_class": "RECESSED_DOWNLIGHT_FIXTURE_SOLID_FILL_INDICATES_NIGHT_L",
+    "similarity_score": 0.9125,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_1_3324_1415.jpg",
+    "predicted_class": "FIRE_ALARM_PANEL__ANNUNCIATOR_60_AFF",
+    "similarity_score": 0.7729,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_1_3394_6416.jpg",
+    "predicted_class": "FIRE_ALARM_PANEL__ANNUNCIATOR_60_AFF",
+    "similarity_score": 0.6158,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_1_3403_6447.jpg",
+    "predicted_class": "ILLUMINED_EXIT_SIGN__EMERGENCY_LIGHT_COMBO_WALL__CEILING",
+    "similarity_score": 0.7852,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_1_3452_6449.jpg",
+    "predicted_class": "WALL_MOUNT_JUNCTION_BOX___18_AFF_UNO_OR_CABINET_MOUNT_IUNCTION_Rox",
+    "similarity_score": 0.732,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_1_3646_543.jpg",
+    "predicted_class": "SPECIAL_PURPOSE_RECEPIACLE__18_AFh_UNO_Lb_OUR_DcCcDTACCCi_Doin_D_connCCTiON_7_OinnCD_cuidniCUcD",
+    "similarity_score": 0.8291,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_1_3718_4632.jpg",
+    "predicted_class": "TRANSFORMER",
+    "similarity_score": 0.7429,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_1_3732_1855.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.9536,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_1_3802_4409.jpg",
+    "predicted_class": "FIRE_ALARM_PANEL__ANNUNCIATOR_60_AFF",
+    "similarity_score": 0.7673,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_1_3888_4294.jpg",
+    "predicted_class": "MOTOR_CONNECTION",
+    "similarity_score": 0.7425,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_1_3912_4321.jpg",
+    "predicted_class": "ILLUMINED_EXIT_SIGN__EMERGENCY_LIGHT_COMBO_WALL__CEILING",
+    "similarity_score": 0.7913,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_1_3951_1316.jpg",
+    "predicted_class": "RECESSED_DOWNLIGHT_FIXTURE_SOLID_FILL_INDICATES_NIGHT_L",
+    "similarity_score": 0.8029,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_1_4054_4292.jpg",
+    "predicted_class": "WALL_MOUNTED_SWITCH_LETTER_INDICATES_TYPE_SINGLE_POLE",
+    "similarity_score": 0.8408,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_1_4169_3041.jpg",
+    "predicted_class": "TRANSFORMER001",
+    "similarity_score": 0.7875,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_1_4203_4208.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.8284,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_1_4329_450.jpg",
+    "predicted_class": "ILLUMINED_EXIT_SIGN__EMERGENCY_LIGHT_COMBO_WALL__CEILING",
+    "similarity_score": 0.8334,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_1_4532_5295.jpg",
+    "predicted_class": "WALL_MOUNTED_SWITCH_LETTER_INDICATES_TYPE_SINGLE_POLE",
+    "similarity_score": 0.7514,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_1_4742_5108.jpg",
+    "predicted_class": "SPECIAL_PURPOSE_RECEPIACLE__18_AFh_UNO_Lb_OUR_DcCcDTACCCi_Doin_D_connCCTiON_7_OinnCD_cuidniCUcD",
+    "similarity_score": 0.889,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_1_4985_4362.jpg",
+    "predicted_class": "SPECIAL_PURPOSE_RECEPIACLE__18_AFh_UNO_Lb_OUR_DcCcDTACCCi_Doin_D_connCCTiON_7_OinnCD_cuidniCUcD",
+    "similarity_score": 0.7211,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_1_5064_5412.jpg",
+    "predicted_class": "TRANSFORMER",
+    "similarity_score": 0.7446,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_1_5141_5218.jpg",
+    "predicted_class": "SPECIAL_PURPOSE_RECEPIACLE__18_AFh_UNO_Lb_OUR_DcCcDTACCCi_Doin_D_connCCTiON_7_OinnCD_cuidniCUcD",
+    "similarity_score": 0.8707,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_1_5199_455.jpg",
+    "predicted_class": "ILLUMINED_EXIT_SIGN__EMERGENCY_LIGHT_COMBO_WALL__CEILING",
+    "similarity_score": 0.8704,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_1_5609_448.jpg",
+    "predicted_class": "ILLUMINED_EXIT_SIGN__EMERGENCY_LIGHT_COMBO_WALL__CEILING",
+    "similarity_score": 0.7535,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_1_5657_4495.jpg",
+    "predicted_class": "SPECIAL_PURPOSE_RECEPIACLE__18_AFh_UNO_Lb_OUR_DcCcDTACCCi_Doin_D_connCCTiON_7_OinnCD_cuidniCUcD",
+    "similarity_score": 0.8524,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_1_5794_2975.jpg",
+    "predicted_class": "RECESSED_DOWNLIGHT_FIXTURE_SOLID_FILL_INDICATES_NIGHT_L",
+    "similarity_score": 0.8742,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_1_5830_1855.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.7272,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_1_6044_1280.jpg",
+    "predicted_class": "TRANSFORMER001",
+    "similarity_score": 0.64,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_1_7075_4774.jpg",
+    "predicted_class": "RECESSED_DOWNLIGHT_FIXTURE_SOLID_FILL_INDICATES_NIGHT_L",
+    "similarity_score": 0.8051,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_1_7104_4391.jpg",
+    "predicted_class": "TRANSFORMER",
+    "similarity_score": 0.8665,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_1_7106_4398.jpg",
+    "predicted_class": "TRANSFORMER",
+    "similarity_score": 0.8823,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_1_7106_5135.jpg",
+    "predicted_class": "SAFETY_SWITCH_POLES_NOTED_F_INDICATES_Ocd_07C_ONOtD",
+    "similarity_score": 0.7429,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_1_7388_3169.jpg",
+    "predicted_class": "TRANSFORMER",
+    "similarity_score": 0.8379,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_1_7415_3102.jpg",
+    "predicted_class": "FIRE_ALARM_PANEL__ANNUNCIATOR_60_AFF",
+    "similarity_score": 0.6043,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_1_741_3577.jpg",
+    "predicted_class": "TRANSFORMER",
+    "similarity_score": 0.7344,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_1_8087_5119.jpg",
+    "predicted_class": "TRANSFORMER",
+    "similarity_score": 0.7835,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_1_8096_5151.jpg",
+    "predicted_class": "TRANSFORMER",
+    "similarity_score": 0.7136,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_2_10106_6041.jpg",
+    "predicted_class": "TRANSFORMER",
+    "similarity_score": 0.8984,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_2_10115_2049.jpg",
+    "predicted_class": "TRANSFORMER",
+    "similarity_score": 0.6577,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_2_10115_6645.jpg",
+    "predicted_class": "2X4_LED_LAY_IN_LIGHTING_FIXTURE_SOLID_FILL_INDICATES_NIGHT_LIGHTING",
+    "similarity_score": 0.8778,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_2_10115_946.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.8773,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_2_10117_1654.jpg",
+    "predicted_class": "QUADRUPLEX_RECEPTACLE_7_18_AFF_UNO",
+    "similarity_score": 0.4424,
+    "status": "\u274c REJECTED"
+  },
+  {
+    "file": "page_2_1054_83.jpg",
+    "pred": "ERROR",
+    "score": 0,
+    "status": "BLANK"
+  },
+  {
+    "file": "page_2_2037_4199.jpg",
+    "predicted_class": "TRANSFORMER",
+    "similarity_score": 0.8371,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_2_2037_680.jpg",
+    "predicted_class": "TRANSFORMER",
+    "similarity_score": 0.5692,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_2_261_2152.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.6349,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_2_265_3043.jpg",
+    "predicted_class": "FIRE_ALARM_PANEL__ANNUNCIATOR_60_AFF",
+    "similarity_score": 0.8215,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_2_3396_81.jpg",
+    "predicted_class": "2X4_LED_LAY_IN_LIGHTING_FIXTURE_SOLID_FILL_INDICATES_NIGHT_LIGHTING",
+    "similarity_score": 0.7482,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_2_3673_1384.jpg",
+    "predicted_class": "DATA_OR_TELEPHONE_OUTLET",
+    "similarity_score": 0.731,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_2_5057_4680.jpg",
+    "predicted_class": "FIRE_ALARM_PANEL__ANNUNCIATOR_60_AFF",
+    "similarity_score": 0.6812,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_2_5064_5566.jpg",
+    "predicted_class": "ILLUMINED_EXIT_SIGN__EMERGENCY_LIGHT_COMBO_WALL__CEILING",
+    "similarity_score": 0.789,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_2_5195_1273.jpg",
+    "predicted_class": "SPECIAL_PURPOSE_RECEPIACLE__18_AFh_UNO_Lb_OUR_DcCcDTACCCi_Doin_D_connCCTiON_7_OinnCD_cuidniCUcD",
+    "similarity_score": 0.7997,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_2_6401_78.jpg",
+    "predicted_class": "2X4_LED_LAY_IN_LIGHTING_FIXTURE_SOLID_FILL_INDICATES_NIGHT_LIGHTING",
+    "similarity_score": 0.7482,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_2_8098_1688.jpg",
+    "predicted_class": "SPECIAL_PURPOSE_RECEPIACLE__18_AFh_UNO_Lb_OUR_DcCcDTACCCi_Doin_D_connCCTiON_7_OinnCD_cuidniCUcD",
+    "similarity_score": 0.6838,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_2_8098_5870.jpg",
+    "predicted_class": "ILLUMINED_EXIT_SIGN__EMERGENCY_LIGHT_COMBO_WALL__CEILING",
+    "similarity_score": 0.8489,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_2_8100_5870.jpg",
+    "predicted_class": "ILLUMINED_EXIT_SIGN__EMERGENCY_LIGHT_COMBO_WALL__CEILING",
+    "similarity_score": 0.8659,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_2_8150_1636.jpg",
+    "predicted_class": "ILLUMINED_EXIT_SIGN__EMERGENCY_LIGHT_COMBO_WALL__CEILING",
+    "similarity_score": 0.7605,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_2_8213_1431.jpg",
+    "predicted_class": "MOTOR_CONNECTION",
+    "similarity_score": 0.9102,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_2_8213_1456.jpg",
+    "predicted_class": "THERMOSTAT",
+    "similarity_score": 0.8488,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_2_8213_1974.jpg",
+    "predicted_class": "EXTERIOR_REMOTE_EGRESS_HEAD",
+    "similarity_score": 0.9444,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_2_8229_3818.jpg",
+    "predicted_class": "DATA_OR_TELEPHONE_OUTLET",
+    "similarity_score": 0.8189,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_2_8233_1638.jpg",
+    "predicted_class": "ILLUMINED_EXIT_SIGN__EMERGENCY_LIGHT_COMBO_WALL__CEILING",
+    "similarity_score": 0.8862,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_2_8233_4560.jpg",
+    "predicted_class": "CEILING_MOUNTED_OCCUPANCYIDAYLIGHT_HARVESTING_SENSOR_SEE_LIGHTING_PLAN_E30_FOR_FURTHER_DESCRIPTION",
+    "similarity_score": 0.9948,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_2_8238_4702.jpg",
+    "predicted_class": "PANELBOARD_INDICATED_208120V_OR_240120V",
+    "similarity_score": 0.8353,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_2_8256_2989.jpg",
+    "predicted_class": "TRANSFORMER",
+    "similarity_score": 0.9054,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_2_8285_1699.jpg",
+    "predicted_class": "SPECIAL_PURPOSE_RECEPIACLE__18_AFh_UNO_Lb_OUR_DcCcDTACCCi_Doin_D_connCCTiON_7_OinnCD_cuidniCUcD",
+    "similarity_score": 0.8266,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_2_8285_1702.jpg",
+    "predicted_class": "SPECIAL_PURPOSE_RECEPIACLE__18_AFh_UNO_Lb_OUR_DcCcDTACCCi_Doin_D_connCCTiON_7_OinnCD_cuidniCUcD",
+    "similarity_score": 0.7203,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_2_8465_6476.jpg",
+    "predicted_class": "ILLUMINED_EXIT_SIGN__EMERGENCY_LIGHT_COMBO_WALL__CEILING",
+    "similarity_score": 0.7001,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_2_8467_3451.jpg",
+    "predicted_class": "WALL_MOUNTED_SWITCH_LETTER_INDICATES_TYPE_SINGLE_POLE",
+    "similarity_score": 0.7402,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_2_8472_2723.jpg",
+    "predicted_class": "CEILING_MOUNTED_OCCUPANCYIDAYLIGHT_HARVESTING_SENSOR_SEE_LIGHTING_PLAN_E30_FOR_FURTHER_DESCRIPTION",
+    "similarity_score": 0.5572,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_2_8472_3093.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.6924,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_2_8472_3377.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.6299,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_2_8472_3713.jpg",
+    "predicted_class": "WALL_MOUNTED_SWITCH_LETTER_INDICATES_TYPE_SINGLE_POLE",
+    "similarity_score": 0.6935,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_2_8472_3818.jpg",
+    "predicted_class": "FIRE_ALARM_PANEL__ANNUNCIATOR_60_AFF",
+    "similarity_score": 0.7475,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_2_8472_4542.jpg",
+    "predicted_class": "WALL_MOUNTED_SWITCH_LETTER_INDICATES_TYPE_SINGLE_POLE",
+    "similarity_score": 0.6935,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_2_8472_5331.jpg",
+    "predicted_class": "FIRE_ALARM_PANEL__ANNUNCIATOR_60_AFF",
+    "similarity_score": 0.6896,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_2_8472_6213.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.773,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_2_8474_2899.jpg",
+    "predicted_class": "WALL_MOUNT_JUNCTION_BOX___18_AFF_UNO_OR_CABINET_MOUNT_IUNCTION_Rox",
+    "similarity_score": 0.6965,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_2_8476_1695.jpg",
+    "predicted_class": "ILLUMINED_EXIT_SIGN__EMERGENCY_LIGHT_COMBO_WALL__CEILING",
+    "similarity_score": 0.5928,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_2_8479_5446.jpg",
+    "predicted_class": "WALL_MOUNTED_SWITCH_LETTER_INDICATES_TYPE_SINGLE_POLE",
+    "similarity_score": 0.6499,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_2_8481_4817.jpg",
+    "predicted_class": "WALL_MOUNTED_SWITCH_LETTER_INDICATES_TYPE_SINGLE_POLE",
+    "similarity_score": 0.8001,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_2_9119_3097.jpg",
+    "predicted_class": "Grul_7_UKUND_FAULI_II_CRRUr_IERREUCF_IAULC_VVITN_WvFVVK",
+    "similarity_score": 0.467,
+    "status": "\u274c REJECTED"
+  },
+  {
+    "file": "page_2_9126_3205.jpg",
+    "predicted_class": "TRANSFORMER",
+    "similarity_score": 0.7456,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_2_9168_5448.jpg",
+    "predicted_class": "WALL_MOUNTED_SWITCH_LETTER_INDICATES_TYPE_SINGLE_POLE",
+    "similarity_score": 0.7551,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_2_9973_6643.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.8958,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_3_10115_2049.jpg",
+    "predicted_class": "TRANSFORMER",
+    "similarity_score": 0.6577,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_3_10115_6645.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.8988,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_3_10115_946.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.8773,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_3_10117_1654.jpg",
+    "predicted_class": "QUADRUPLEX_RECEPTACLE_7_18_AFF_UNO",
+    "similarity_score": 0.4424,
+    "status": "\u274c REJECTED"
+  },
+  {
+    "file": "page_3_1519_4260.jpg",
+    "predicted_class": "RECESSED_DOWNLIGHT_FIXTURE_SOLID_FILL_INDICATES_NIGHT_L",
+    "similarity_score": 0.8292,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_3_261_2152.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.6349,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_3_265_3043.jpg",
+    "predicted_class": "FIRE_ALARM_PANEL__ANNUNCIATOR_60_AFF",
+    "similarity_score": 0.8215,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_3_2702_5694.jpg",
+    "predicted_class": "ILLUMINED_EXIT_SIGN__EMERGENCY_LIGHT_COMBO_WALL__CEILING",
+    "similarity_score": 0.623,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_3_3723_5911.jpg",
+    "predicted_class": "WALL_MOUNTED_SWITCH_LETTER_INDICATES_TYPE_SINGLE_POLE",
+    "similarity_score": 0.7815,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_3_5898_5401.jpg",
+    "predicted_class": "SPECIAL_PURPOSE_RECEPIACLE__18_AFh_UNO_Lb_OUR_DcCcDTACCCi_Doin_D_connCCTiON_7_OinnCD_cuidniCUcD",
+    "similarity_score": 0.7108,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_3_6315_5904.jpg",
+    "predicted_class": "TRANSFORMER",
+    "similarity_score": 0.8297,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_3_6317_5899.jpg",
+    "predicted_class": "TRANSFORMER",
+    "similarity_score": 0.8157,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_3_6319_2680.jpg",
+    "predicted_class": "QUADRUPLEX_RECEPTACLE_7_18_AFF_UNO",
+    "similarity_score": 0.6891,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_3_6331_1282.jpg",
+    "predicted_class": "FIRE_ALARM_PANEL__ANNUNCIATOR_60_AFF",
+    "similarity_score": 0.6684,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_3_6335_969.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.8798,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_3_6452_5225.jpg",
+    "predicted_class": "DATA_OR_TELEPHONE_OUTLET",
+    "similarity_score": 0.8834,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_3_6459_1970.jpg",
+    "predicted_class": "SPECIAL_PURPOSE_RECEPIACLE__18_AFh_UNO_Lb_OUR_DcCcDTACCCi_Doin_D_connCCTiON_7_OinnCD_cuidniCUcD",
+    "similarity_score": 0.733,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_3_6461_705.jpg",
+    "predicted_class": "SPECIAL_PURPOSE_RECEPIACLE__18_AFh_UNO_Lb_OUR_DcCcDTACCCi_Doin_D_connCCTiON_7_OinnCD_cuidniCUcD",
+    "similarity_score": 0.6815,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_3_6522_1458.jpg",
+    "predicted_class": "ILLUMINED_EXIT_SIGN__EMERGENCY_LIGHT_COMBO_WALL__CEILING",
+    "similarity_score": 0.7819,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_3_6522_2225.jpg",
+    "predicted_class": "RECESSED_DOWNLIGHT_FIXTURE_SOLID_FILL_INDICATES_NIGHT_L",
+    "similarity_score": 0.8058,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_3_6525_1124.jpg",
+    "predicted_class": "TRANSFORMER",
+    "similarity_score": 0.8699,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_3_6525_1289.jpg",
+    "predicted_class": "ILLUMINED_EXIT_SIGN__EMERGENCY_LIGHT_COMBO_WALL__CEILING",
+    "similarity_score": 0.8422,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_3_6549_5063.jpg",
+    "predicted_class": "SPECIAL_PURPOSE_RECEPIACLE__18_AFh_UNO_Lb_OUR_DcCcDTACCCi_Doin_D_connCCTiON_7_OinnCD_cuidniCUcD",
+    "similarity_score": 0.7108,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_3_6567_800.jpg",
+    "predicted_class": "PUSH_BUTTON_STATION",
+    "similarity_score": 0.6689,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_3_6603_4916.jpg",
+    "predicted_class": "DATA_OR_TELEPHONE_OUTLET",
+    "similarity_score": 0.7722,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_3_6867_4921.jpg",
+    "predicted_class": "FIRE_ALARM_PANEL__ANNUNCIATOR_60_AFF",
+    "similarity_score": 0.7615,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_3_6885_4916.jpg",
+    "predicted_class": "FIRE_ALARM_PANEL__ANNUNCIATOR_60_AFF",
+    "similarity_score": 0.7909,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_3_6937_971.jpg",
+    "predicted_class": "TRANSFORMER",
+    "similarity_score": 0.8763,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_3_6944_1124.jpg",
+    "predicted_class": "TRANSFORMER",
+    "similarity_score": 0.8876,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_3_6960_4659.jpg",
+    "predicted_class": "SPECIAL_PURPOSE_RECEPIACLE__18_AFh_UNO_Lb_OUR_DcCcDTACCCi_Doin_D_connCCTiON_7_OinnCD_cuidniCUcD",
+    "similarity_score": 0.7841,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_3_7079_967.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.6824,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_3_7131_4998.jpg",
+    "predicted_class": "WALL_MOUNT_JUNCTION_BOX___18_AFF_UNO_OR_CABINET_MOUNT_IUNCTION_Rox",
+    "similarity_score": 0.8628,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_3_7149_4357.jpg",
+    "predicted_class": "TRANSFORMER",
+    "similarity_score": 0.7191,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_3_7217_4966.jpg",
+    "predicted_class": "SPECIAL_PURPOSE_RECEPIACLE__18_AFh_UNO_Lb_OUR_DcCcDTACCCi_Doin_D_connCCTiON_7_OinnCD_cuidniCUcD",
+    "similarity_score": 0.8952,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_3_7277_4968.jpg",
+    "predicted_class": "TRANSFORMER",
+    "similarity_score": 0.7648,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_4_10115_2049.jpg",
+    "predicted_class": "TRANSFORMER",
+    "similarity_score": 0.6577,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_4_10115_946.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.8773,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_4_10117_1654.jpg",
+    "predicted_class": "QUADRUPLEX_RECEPTACLE_7_18_AFF_UNO",
+    "similarity_score": 0.4424,
+    "status": "\u274c REJECTED"
+  },
+  {
+    "file": "page_4_10129_6645.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.9127,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_4_1845_5345.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.92,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_4_1940_5205.jpg",
+    "predicted_class": "QUARD_RECEPTACLE00009",
+    "similarity_score": 0.7843,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_4_2035_5194.jpg",
+    "predicted_class": "WALL_MOUNTED_SWITCH_LETTER_INDICATES_TYPE_SINGLE_POLE",
+    "similarity_score": 0.7643,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_4_2089_5212.jpg",
+    "predicted_class": "FIRE_ALARM_PANEL__ANNUNCIATOR_60_AFF",
+    "similarity_score": 0.7764,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_4_2386_5408.jpg",
+    "predicted_class": "ILLUMINED_EXIT_SIGN__EMERGENCY_LIGHT_COMBO_WALL__CEILING",
+    "similarity_score": 0.8261,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_4_2434_5514.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.7028,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_4_2436_5345.jpg",
+    "predicted_class": "MOTOR_CONNECTION",
+    "similarity_score": 0.8733,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_4_2438_4328.jpg",
+    "predicted_class": "DUPLEX_RECEPTACLE003",
+    "similarity_score": 0.8444,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_4_2440_1070.jpg",
+    "predicted_class": "TRANSFORMER001",
+    "similarity_score": 0.6276,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_4_2490_5155.jpg",
+    "predicted_class": "WALL_MOUNTED_SWITCH_LETTER_INDICATES_TYPE_SINGLE_POLE",
+    "similarity_score": 0.5843,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_4_2528_1706.jpg",
+    "predicted_class": "FIRE_ALARM_PANEL__ANNUNCIATOR_60_AFF",
+    "similarity_score": 0.501,
+    "status": "\u274c REJECTED"
+  },
+  {
+    "file": "page_4_2562_5300.jpg",
+    "predicted_class": "QUADRUPLEX_RECEPTACLE_7_18_AFF_UNO",
+    "similarity_score": 0.7912,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_4_2601_5530.jpg",
+    "predicted_class": "ILLUMINED_EXIT_SIGN__EMERGENCY_LIGHT_COMBO_WALL__CEILING",
+    "similarity_score": 0.8089,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_4_261_2152.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.6349,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_4_2646_5406.jpg",
+    "predicted_class": "WALL_MOUNTED_SWITCH_LETTER_INDICATES_TYPE_SINGLE_POLE",
+    "similarity_score": 0.6242,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_4_265_3043.jpg",
+    "predicted_class": "FIRE_ALARM_PANEL__ANNUNCIATOR_60_AFF",
+    "similarity_score": 0.8215,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_4_2727_5369.jpg",
+    "predicted_class": "ILLUMINED_EXIT_SIGN__EMERGENCY_LIGHT_COMBO_WALL__CEILING",
+    "similarity_score": 0.8111,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_4_2882_1853.jpg",
+    "predicted_class": "ILLUMINED_EXIT_SIGN__EMERGENCY_LIGHT_COMBO_WALL__CEILING",
+    "similarity_score": 0.7056,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_4_2927_4227.jpg",
+    "predicted_class": "QUARD_RECEPTACLE00009",
+    "similarity_score": 0.9337,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_4_2961_5092.jpg",
+    "predicted_class": "SAFETY_SWITCH_POLES_NOTED_F_INDICATES_Ocd_07C_ONOtD",
+    "similarity_score": 0.6232,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_4_2961_5701.jpg",
+    "predicted_class": "TRANSFORMER",
+    "similarity_score": 0.6536,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_4_2963_1641.jpg",
+    "predicted_class": "TRANSFORMER",
+    "similarity_score": 0.6839,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_4_2963_5092.jpg",
+    "predicted_class": "TRANSFORMER",
+    "similarity_score": 0.6705,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_4_2963_5480.jpg",
+    "predicted_class": "2X4_LED_LAY_IN_LIGHTING_FIXTURE_SOLID_FILL_INDICATES_NIGHT_LIGHTING",
+    "similarity_score": 0.485,
+    "status": "\u274c REJECTED"
+  },
+  {
+    "file": "page_4_2981_5480.jpg",
+    "predicted_class": "FIRE_ALARM_PANEL__ANNUNCIATOR_60_AFF",
+    "similarity_score": 0.6238,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_4_3083_4438.jpg",
+    "predicted_class": "FIRE_ALARM_PANEL__ANNUNCIATOR_60_AFF",
+    "similarity_score": 0.7558,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_4_3202_4648.jpg",
+    "predicted_class": "SPECIAL_PURPOSE_RECEPIACLE__18_AFh_UNO_Lb_OUR_DcCcDTACCCi_Doin_D_connCCTiON_7_OinnCD_cuidniCUcD",
+    "similarity_score": 0.8556,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_4_3301_1853.jpg",
+    "predicted_class": "WALL_MOUNTED_SWITCH_LETTER_INDICATES_TYPE_SINGLE_POLE",
+    "similarity_score": 0.7026,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_4_3353_4335.jpg",
+    "predicted_class": "MOTOR_CONNECTION",
+    "similarity_score": 0.7003,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_4_3455_4393.jpg",
+    "predicted_class": "TRANSFORMER",
+    "similarity_score": 0.7737,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_4_3491_4526.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.741,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_4_3502_4479.jpg",
+    "predicted_class": "QUADRUPLEX_RECEPTACLE_7_18_AFF_UNO",
+    "similarity_score": 0.8397,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_4_3606_4560.jpg",
+    "predicted_class": "SPECIAL_PURPOSE_RECEPIACLE__18_AFh_UNO_Lb_OUR_DcCcDTACCCi_Doin_D_connCCTiON_7_OinnCD_cuidniCUcD",
+    "similarity_score": 0.7139,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_4_3622_4562.jpg",
+    "predicted_class": "QUARD_RECEPTACLE00009",
+    "similarity_score": 0.8753,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_4_3813_4445.jpg",
+    "predicted_class": "SPECIAL_PURPOSE_RECEPIACLE__18_AFh_UNO_Lb_OUR_DcCcDTACCCi_Doin_D_connCCTiON_7_OinnCD_cuidniCUcD",
+    "similarity_score": 0.7708,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_4_3824_4447.jpg",
+    "predicted_class": "ILLUMINED_EXIT_SIGN__EMERGENCY_LIGHT_COMBO_WALL__CEILING",
+    "similarity_score": 0.7224,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_4_3833_4319.jpg",
+    "predicted_class": "WALL_MOUNTED_SWITCH_LETTER_INDICATES_TYPE_SINGLE_POLE",
+    "similarity_score": 0.612,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_4_3908_1221.jpg",
+    "predicted_class": "WALL_MOUNTED_SWITCH_LETTER_INDICATES_TYPE_SINGLE_POLE",
+    "similarity_score": 0.7543,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_4_3908_1273.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.746,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_4_3912_1532.jpg",
+    "predicted_class": "WALL_MOUNTED_SWITCH_LETTER_INDICATES_TYPE_SINGLE_POLE",
+    "similarity_score": 0.7651,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_4_3978_1853.jpg",
+    "predicted_class": "FIRE_ALARM_PANEL__ANNUNCIATOR_60_AFF",
+    "similarity_score": 0.7816,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_4_4054_1170.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.8362,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_4_4066_1061.jpg",
+    "predicted_class": "ILLUMINED_EXIT_SIGN__EMERGENCY_LIGHT_COMBO_WALL__CEILING",
+    "similarity_score": 0.7859,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_4_4066_1532.jpg",
+    "predicted_class": "TRANSFORMER",
+    "similarity_score": 0.9468,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_4_4068_1422.jpg",
+    "predicted_class": "TRANSFORMER",
+    "similarity_score": 0.9017,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_4_4232_1855.jpg",
+    "predicted_class": "FIRE_ALARM_PANEL__ANNUNCIATOR_60_AFF",
+    "similarity_score": 0.7444,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_4_4327_5572.jpg",
+    "predicted_class": "EXTERIOR_WALL_LIGHT__MOUNT_84_AFF_TO_TOP_OF_FIXTURE",
+    "similarity_score": 0.8185,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_4_4449_4865.jpg",
+    "predicted_class": "ILLUMINED_EXIT_SIGN__EMERGENCY_LIGHT_COMBO_WALL__CEILING",
+    "similarity_score": 0.8666,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_4_4476_5119.jpg",
+    "predicted_class": "SPECIAL_PURPOSE_RECEPIACLE__18_AFh_UNO_Lb_OUR_DcCcDTACCCi_Doin_D_connCCTiON_7_OinnCD_cuidniCUcD",
+    "similarity_score": 0.7795,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_4_4487_5020.jpg",
+    "predicted_class": "WALL_MOUNT_JUNCTION_BOX___18_AFF_UNO_OR_CABINET_MOUNT_IUNCTION_Rox",
+    "similarity_score": 0.6127,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_4_4643_1325.jpg",
+    "predicted_class": "QUARD_RECEPTACLE00009",
+    "similarity_score": 0.7647,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_4_4645_1064.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.8612,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_4_4694_1706.jpg",
+    "predicted_class": "FIRE_ALARM_PANEL__ANNUNCIATOR_60_AFF",
+    "similarity_score": 0.864,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_4_4854_595.jpg",
+    "predicted_class": "WALL_MOUNTED_SWITCH_LETTER_INDICATES_TYPE_SINGLE_POLE",
+    "similarity_score": 0.6753,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_4_4861_590.jpg",
+    "predicted_class": "ILLUMINED_EXIT_SIGN__EMERGENCY_LIGHT_COMBO_WALL__CEILING",
+    "similarity_score": 0.732,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_4_5283_4840.jpg",
+    "predicted_class": "WALL_MOUNTED_SWITCH_LETTER_INDICATES_TYPE_SINGLE_POLE",
+    "similarity_score": 0.6962,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_4_5375_4846.jpg",
+    "predicted_class": "SPECIAL_PURPOSE_RECEPIACLE__18_AFh_UNO_Lb_OUR_DcCcDTACCCi_Doin_D_connCCTiON_7_OinnCD_cuidniCUcD",
+    "similarity_score": 0.776,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_4_5380_5020.jpg",
+    "predicted_class": "GFCI_7_GROUND_FAULT_INTERRUPTER_RECEPTACLE_003",
+    "similarity_score": 0.7564,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_4_5458_5020.jpg",
+    "predicted_class": "GFCI_7_GROUND_FAULT_INTERRUPTER_RECEPTACLE_003",
+    "similarity_score": 0.7786,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_4_5467_5735.jpg",
+    "predicted_class": "RECESSED_DOWNLIGHT_FIXTURE_SOLID_FILL_INDICATES_NIGHT_L",
+    "similarity_score": 0.7939,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_4_5474_4946.jpg",
+    "predicted_class": "TRANSFORMER",
+    "similarity_score": 0.7998,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_4_5517_4254.jpg",
+    "predicted_class": "GFCI_7_GROUND_FAULT_INTERRUPTER_RECEPTACLE_003",
+    "similarity_score": 0.7685,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_4_5517_4369.jpg",
+    "predicted_class": "ILLUMINED_EXIT_SIGN__EMERGENCY_LIGHT_COMBO_WALL__CEILING",
+    "similarity_score": 0.7921,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_4_6040_5020.jpg",
+    "predicted_class": "SPECIAL_PURPOSE_RECEPIACLE__18_AFh_UNO_Lb_OUR_DcCcDTACCCi_Doin_D_connCCTiON_7_OinnCD_cuidniCUcD",
+    "similarity_score": 0.5888,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_4_6101_5020.jpg",
+    "predicted_class": "WALL_MOUNT_JUNCTION_BOX___18_AFF_UNO_OR_CABINET_MOUNT_IUNCTION_Rox",
+    "similarity_score": 0.6039,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_4_6128_4339.jpg",
+    "predicted_class": "TRANSFORMER",
+    "similarity_score": 0.7618,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_4_6155_5025.jpg",
+    "predicted_class": "QUARD_RECEPTACLE00009",
+    "similarity_score": 0.9103,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_4_6171_5112.jpg",
+    "predicted_class": "QUARD_RECEPTACLE00009",
+    "similarity_score": 0.7316,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_4_6209_5025.jpg",
+    "predicted_class": "QUARD_RECEPTACLE00009",
+    "similarity_score": 0.8162,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_4_6254_4360.jpg",
+    "predicted_class": "FIRE_ALARM_PANEL__ANNUNCIATOR_60_AFF",
+    "similarity_score": 0.6763,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_4_6263_5022.jpg",
+    "predicted_class": "SPECIAL_PURPOSE_RECEPIACLE__18_AFh_UNO_Lb_OUR_DcCcDTACCCi_Doin_D_connCCTiON_7_OinnCD_cuidniCUcD",
+    "similarity_score": 0.7521,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_4_6279_4362.jpg",
+    "predicted_class": "FIRE_ALARM_PANEL__ANNUNCIATOR_60_AFF",
+    "similarity_score": 0.4969,
+    "status": "\u274c REJECTED"
+  },
+  {
+    "file": "page_4_6292_4281.jpg",
+    "predicted_class": "ILLUMINED_EXIT_SIGN__EMERGENCY_LIGHT_COMBO_WALL__CEILING",
+    "similarity_score": 0.8495,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_4_6324_5288.jpg",
+    "predicted_class": "GFCI_7_GROUND_FAULT_INTERRUPTER_RECEPTACLE_003",
+    "similarity_score": 0.7467,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_4_6356_5329.jpg",
+    "predicted_class": "TRANSFORMER",
+    "similarity_score": 0.9304,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_4_6383_5877.jpg",
+    "predicted_class": "TRANSFORMER",
+    "similarity_score": 0.8201,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_4_6392_4321.jpg",
+    "predicted_class": "WALL_MOUNTED_SWITCH_LETTER_INDICATES_TYPE_SINGLE_POLE",
+    "similarity_score": 0.6918,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_4_6401_5007.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.6373,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_4_6403_5710.jpg",
+    "predicted_class": "EXTERIOR_REMOTE_EGRESS_HEAD",
+    "similarity_score": 0.5159,
+    "status": "\u274c REJECTED"
+  },
+  {
+    "file": "page_4_6423_4251.jpg",
+    "predicted_class": "QUADRUPLEX_RECEPTACLE_7_18_AFF_UNO",
+    "similarity_score": 0.8759,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_4_6473_5004.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.9466,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_4_6477_4256.jpg",
+    "predicted_class": "QUARD_RECEPTACLE00009",
+    "similarity_score": 0.8667,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_4_6525_4251.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.7515,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_4_6565_5739.jpg",
+    "predicted_class": "QUARD_RECEPTACLE00009",
+    "similarity_score": 0.8388,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_4_6788_4393.jpg",
+    "predicted_class": "ILLUMINED_EXIT_SIGN__EMERGENCY_LIGHT_COMBO_WALL__CEILING",
+    "similarity_score": 0.8041,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_4_6842_4258.jpg",
+    "predicted_class": "SPECIAL_PURPOSE_RECEPIACLE__18_AFh_UNO_Lb_OUR_DcCcDTACCCi_Doin_D_connCCTiON_7_OinnCD_cuidniCUcD",
+    "similarity_score": 0.8613,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_4_6845_4312.jpg",
+    "predicted_class": "EXTERIOR_WALL_LIGHT__MOUNT_84_AFF_TO_TOP_OF_FIXTURE",
+    "similarity_score": 0.8235,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_4_7009_5570.jpg",
+    "predicted_class": "FIRE_ALARM_PANEL__ANNUNCIATOR_60_AFF",
+    "similarity_score": 0.7714,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_4_7079_4258.jpg",
+    "predicted_class": "QUARD_RECEPTACLE00009",
+    "similarity_score": 0.8034,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_4_7084_4112.jpg",
+    "predicted_class": "MOTOR_CONNECTION",
+    "similarity_score": 0.7781,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_4_7084_4950.jpg",
+    "predicted_class": "FIRE_ALARM_PANEL__ANNUNCIATOR_60_AFF",
+    "similarity_score": 0.6072,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_4_7090_5741.jpg",
+    "predicted_class": "QUADRUPLEX_RECEPTACLE_7_18_AFF_UNO",
+    "similarity_score": 0.6548,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_4_7097_4459.jpg",
+    "predicted_class": "EXTERIOR_WALL_LIGHT__MOUNT_84_AFF_TO_TOP_OF_FIXTURE",
+    "similarity_score": 0.7412,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_4_7102_4484.jpg",
+    "predicted_class": "QUADRUPLEX_RECEPTACLE_7_18_AFF_UNO",
+    "similarity_score": 0.7908,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_4_7120_4251.jpg",
+    "predicted_class": "GFCI_7_GROUND_FAULT_INTERRUPTER_RECEPTACLE0009",
+    "similarity_score": 0.6555,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_4_7124_4100.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.8223,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_4_7124_4103.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.8155,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_4_7124_4107.jpg",
+    "predicted_class": "QUARD_RECEPTACLE00009",
+    "similarity_score": 0.7329,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_4_7158_4251.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.9085,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_4_7284_5081.jpg",
+    "predicted_class": "TRANSFORMER",
+    "similarity_score": 0.8377,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_4_7291_4923.jpg",
+    "predicted_class": "SPECIAL_PURPOSE_RECEPIACLE__18_AFh_UNO_Lb_OUR_DcCcDTACCCi_Doin_D_connCCTiON_7_OinnCD_cuidniCUcD",
+    "similarity_score": 0.7481,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_4_7345_5741.jpg",
+    "predicted_class": "QUARD_RECEPTACLE00009",
+    "similarity_score": 0.6788,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_4_7368_4923.jpg",
+    "predicted_class": "SPECIAL_PURPOSE_RECEPIACLE__18_AFh_UNO_Lb_OUR_DcCcDTACCCi_Doin_D_connCCTiON_7_OinnCD_cuidniCUcD",
+    "similarity_score": 0.6574,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_4_7370_4923.jpg",
+    "predicted_class": "GFCI_7_GROUND_FAULT_INTERRUPTER_RECEPTACLE_003",
+    "similarity_score": 0.6784,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_4_7446_5264.jpg",
+    "predicted_class": "SAFETY_SWITCH_POLES_NOTED_F_INDICATES_Ocd_07C_ONOtD",
+    "similarity_score": 0.7648,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_4_7665_5741.jpg",
+    "predicted_class": "QUARD_RECEPTACLE00009",
+    "similarity_score": 0.745,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_4_7715_5739.jpg",
+    "predicted_class": "QUADRUPLEX_RECEPTACLE_7_18_AFF_UNO",
+    "similarity_score": 0.905,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_4_7787_5539.jpg",
+    "predicted_class": "ILLUMINED_EXIT_SIGN__EMERGENCY_LIGHT_COMBO_WALL__CEILING",
+    "similarity_score": 0.816,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_4_7809_5640.jpg",
+    "predicted_class": "EXTERIOR_WALL_LIGHT__MOUNT_84_AFF_TO_TOP_OF_FIXTURE",
+    "similarity_score": 0.7172,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_4_7809_5735.jpg",
+    "predicted_class": "SPECIAL_PURPOSE_RECEPIACLE__18_AFh_UNO_Lb_OUR_DcCcDTACCCi_Doin_D_connCCTiON_7_OinnCD_cuidniCUcD",
+    "similarity_score": 0.8601,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_4_7816_4245.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.8924,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_4_7832_4105.jpg",
+    "predicted_class": "QUADRUPLEX_RECEPTACLE_7_18_AFF_UNO",
+    "similarity_score": 0.7673,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_4_7850_4384.jpg",
+    "predicted_class": "WALL_MOUNT_JUNCTION_BOX___18_AFF_UNO_OR_CABINET_MOUNT_IUNCTION_Rox",
+    "similarity_score": 0.7276,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_4_7852_4242.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.8809,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_4_7854_5739.jpg",
+    "predicted_class": "WALL_MOUNT_JUNCTION_BOX___18_AFF_UNO_OR_CABINET_MOUNT_IUNCTION_Rox",
+    "similarity_score": 0.6121,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_4_7893_4265.jpg",
+    "predicted_class": "FIRE_ALARM_PANEL__ANNUNCIATOR_60_AFF",
+    "similarity_score": 0.7576,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_4_7940_5613.jpg",
+    "predicted_class": "RECESSED_DOWNLIGHT_FIXTURE_SOLID_FILL_INDICATES_NIGHT_L",
+    "similarity_score": 0.7921,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_4_8301_5827.jpg",
+    "predicted_class": "TRANSFORMER",
+    "similarity_score": 0.7549,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_4_8301_5829.jpg",
+    "predicted_class": "SPECIAL_PURPOSE_RECEPIACLE__18_AFh_UNO_Lb_OUR_DcCcDTACCCi_Doin_D_connCCTiON_7_OinnCD_cuidniCUcD",
+    "similarity_score": 0.7358,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_4_8357_5832.jpg",
+    "predicted_class": "TRANSFORMER",
+    "similarity_score": 0.9583,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_4_8404_5701.jpg",
+    "predicted_class": "WALL_MOUNT_JUNCTION_BOX___18_AFF_UNO_OR_CABINET_MOUNT_IUNCTION_Rox",
+    "similarity_score": 0.7728,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_4_8416_5829.jpg",
+    "predicted_class": "SPECIAL_PURPOSE_RECEPIACLE__18_AFh_UNO_Lb_OUR_DcCcDTACCCi_Doin_D_connCCTiON_7_OinnCD_cuidniCUcD",
+    "similarity_score": 0.8455,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_4_8452_4260.jpg",
+    "predicted_class": "WALL_MOUNTED_SWITCH_LETTER_INDICATES_TYPE_SINGLE_POLE",
+    "similarity_score": 0.7318,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_4_8490_5719.jpg",
+    "predicted_class": "FIRE_ALARM_PANEL__ANNUNCIATOR_60_AFF",
+    "similarity_score": 0.7532,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_4_8537_5748.jpg",
+    "predicted_class": "WALL_MOUNTED_SWITCH_LETTER_INDICATES_TYPE_SINGLE_POLE",
+    "similarity_score": 0.7226,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_4_8648_4892.jpg",
+    "predicted_class": "SPECIAL_PURPOSE_RECEPIACLE__18_AFh_UNO_Lb_OUR_DcCcDTACCCi_Doin_D_connCCTiON_7_OinnCD_cuidniCUcD",
+    "similarity_score": 0.8717,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_4_8648_5728.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.9084,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_4_8650_4267.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.8411,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_4_8677_5363.jpg",
+    "predicted_class": "SPECIAL_PURPOSE_RECEPIACLE__18_AFh_UNO_Lb_OUR_DcCcDTACCCi_Doin_D_connCCTiON_7_OinnCD_cuidniCUcD",
+    "similarity_score": 0.8227,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_4_8837_4436.jpg",
+    "predicted_class": "QUADRUPLEX_RECEPTACLE_7_18_AFF_UNO",
+    "similarity_score": 0.7575,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_4_8837_4934.jpg",
+    "predicted_class": "QUARD_RECEPTACLE00009",
+    "similarity_score": 0.9567,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_4_8837_4937.jpg",
+    "predicted_class": "QUARD_RECEPTACLE00009",
+    "similarity_score": 0.9711,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_4_8837_5131.jpg",
+    "predicted_class": "ILLUMINED_EXIT_SIGN__EMERGENCY_LIGHT_COMBO_WALL__CEILING",
+    "similarity_score": 0.7258,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_4_8839_4544.jpg",
+    "predicted_class": "QUADRUPLEX_RECEPTACLE_7_18_AFF_UNO",
+    "similarity_score": 0.8719,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_4_8839_5293.jpg",
+    "predicted_class": "DUPLEX_RECEPTACLE003",
+    "similarity_score": 0.8135,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_4_8916_4206.jpg",
+    "predicted_class": "SAFETY_SWITCH_POLES_NOTED_F_INDICATES_Ocd_07C_ONOtD",
+    "similarity_score": 0.7135,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_4_8923_4213.jpg",
+    "predicted_class": "SAFETY_SWITCH_POLES_NOTED_F_INDICATES_Ocd_07C_ONOtD",
+    "similarity_score": 0.7331,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_5_10115_2049.jpg",
+    "predicted_class": "TRANSFORMER",
+    "similarity_score": 0.6577,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_5_10115_946.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.8773,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_5_10117_1654.jpg",
+    "predicted_class": "QUADRUPLEX_RECEPTACLE_7_18_AFF_UNO",
+    "similarity_score": 0.4424,
+    "status": "\u274c REJECTED"
+  },
+  {
+    "file": "page_5_10129_6645.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.9127,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_5_1255_2644.jpg",
+    "predicted_class": "TRANSFORMER",
+    "similarity_score": 0.8256,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_5_1282_2432.jpg",
+    "predicted_class": "TRANSFORMER",
+    "similarity_score": 0.8871,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_5_1296_2227.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.6833,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_5_1325_2434.jpg",
+    "predicted_class": "ILLUMINED_EXIT_SIGN__EMERGENCY_LIGHT_COMBO_WALL__CEILING",
+    "similarity_score": 0.8847,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_5_1426_786.jpg",
+    "predicted_class": "TRANSFORMER",
+    "similarity_score": 0.8332,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_5_1428_834.jpg",
+    "predicted_class": "FIRE_ALARM_PANEL__ANNUNCIATOR_60_AFF",
+    "similarity_score": 0.6122,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_5_1467_2437.jpg",
+    "predicted_class": "TRANSFORMER",
+    "similarity_score": 0.7761,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_5_1758_2651.jpg",
+    "predicted_class": "WALL_MOUNTED_SWITCH_LETTER_INDICATES_TYPE_SINGLE_POLE",
+    "similarity_score": 0.7617,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_5_1787_2452.jpg",
+    "predicted_class": "TRANSFORMER",
+    "similarity_score": 0.833,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_5_1976_2655.jpg",
+    "predicted_class": "THERMOSTAT",
+    "similarity_score": 0.8076,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_5_2181_3077.jpg",
+    "predicted_class": "TRANSFORMER",
+    "similarity_score": 0.7282,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_5_2238_3079.jpg",
+    "predicted_class": "TRANSFORMER",
+    "similarity_score": 0.8903,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_5_2323_3077.jpg",
+    "predicted_class": "TRANSFORMER",
+    "similarity_score": 0.8707,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_5_2335_2790.jpg",
+    "predicted_class": "FIRE_ALARM_PANEL__ANNUNCIATOR_60_AFF",
+    "similarity_score": 0.8894,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_5_2337_2213.jpg",
+    "predicted_class": "TRANSFORMER",
+    "similarity_score": 0.8487,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_5_2339_2795.jpg",
+    "predicted_class": "FIRE_ALARM_PANEL__ANNUNCIATOR_60_AFF",
+    "similarity_score": 0.6527,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_5_2395_2371.jpg",
+    "predicted_class": "SPECIAL_PURPOSE_RECEPIACLE__18_AFh_UNO_Lb_OUR_DcCcDTACCCi_Doin_D_connCCTiON_7_OinnCD_cuidniCUcD",
+    "similarity_score": 0.7483,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_5_2409_2648.jpg",
+    "predicted_class": "WALL_MOUNTED_SWITCH_LETTER_INDICATES_TYPE_SINGLE_POLE",
+    "similarity_score": 0.7354,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_5_261_2152.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.6349,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_5_265_3043.jpg",
+    "predicted_class": "FIRE_ALARM_PANEL__ANNUNCIATOR_60_AFF",
+    "similarity_score": 0.8215,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_5_2729_3088.jpg",
+    "predicted_class": "TRANSFORMER001",
+    "similarity_score": 0.7686,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_5_2837_2651.jpg",
+    "predicted_class": "WALL_MOUNTED_SWITCH_LETTER_INDICATES_TYPE_SINGLE_POLE",
+    "similarity_score": 0.6782,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_5_2839_2213.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.8687,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_5_2903_3047.jpg",
+    "predicted_class": "ILLUMINED_EXIT_SIGN__EMERGENCY_LIGHT_COMBO_WALL__CEILING",
+    "similarity_score": 0.8293,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_5_2923_3079.jpg",
+    "predicted_class": "TRANSFORMER",
+    "similarity_score": 0.9238,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_5_2925_2788.jpg",
+    "predicted_class": "TRANSFORMER",
+    "similarity_score": 0.7851,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_5_3056_2651.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.6935,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_5_3182_3079.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.7269,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_5_3261_4995.jpg",
+    "predicted_class": "ILLUMINED_EXIT_SIGN__EMERGENCY_LIGHT_COMBO_WALL__CEILING",
+    "similarity_score": 0.8455,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_5_3398_2218.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.8713,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_5_3398_3086.jpg",
+    "predicted_class": "TRANSFORMER",
+    "similarity_score": 0.8159,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_5_3425_2903.jpg",
+    "pred": "ERROR",
+    "score": 0,
+    "status": "BLANK"
+  },
+  {
+    "file": "page_5_3486_2446.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.8901,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_5_3489_2434.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.7179,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_5_3529_2937.jpg",
+    "predicted_class": "SPECIAL_PURPOSE_RECEPIACLE__18_AFh_UNO_Lb_OUR_DcCcDTACCCi_Doin_D_connCCTiON_7_OinnCD_cuidniCUcD",
+    "similarity_score": 0.671,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_5_3712_5025.jpg",
+    "predicted_class": "WALL_MOUNTED_SWITCH_LETTER_INDICATES_TYPE_SINGLE_POLE",
+    "similarity_score": 0.8857,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_5_3752_4648.jpg",
+    "predicted_class": "WALL_MOUNTED_SWITCH_LETTER_INDICATES_TYPE_SINGLE_POLE",
+    "similarity_score": 0.787,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_5_3759_4941.jpg",
+    "predicted_class": "SPECIAL_PURPOSE_RECEPIACLE__18_AFh_UNO_Lb_OUR_DcCcDTACCCi_Doin_D_connCCTiON_7_OinnCD_cuidniCUcD",
+    "similarity_score": 0.8331,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_5_3894_4605.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.9768,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_5_3894_5712.jpg",
+    "predicted_class": "GFCI_7_GROUND_FAULT_INTERRUPTER_RECEPTACLE_18_AFF_UNO",
+    "similarity_score": 0.7166,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_5_3906_5103.jpg",
+    "predicted_class": "TRANSFORMER",
+    "similarity_score": 0.8524,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_5_3919_5462.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.8753,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_5_3926_2775.jpg",
+    "predicted_class": "MOTOR_CONNECTION",
+    "similarity_score": 0.7413,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_5_4061_2432.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.9052,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_5_4061_3077.jpg",
+    "predicted_class": "WALL_MOUNTED_SWITCH_LETTER_INDICATES_TYPE_SINGLE_POLE",
+    "similarity_score": 0.7296,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_5_4063_2211.jpg",
+    "predicted_class": "TRANSFORMER",
+    "similarity_score": 0.8189,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_5_4063_2218.jpg",
+    "predicted_class": "TRANSFORMER",
+    "similarity_score": 0.8178,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_5_4066_2342.jpg",
+    "predicted_class": "FIRE_ALARM_PANEL__ANNUNCIATOR_60_AFF",
+    "similarity_score": 0.799,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_5_4066_3043.jpg",
+    "predicted_class": "2X4_LED_LAY_IN_LIGHTING_FIXTURE_SOLID_FILL_INDICATES_NIGHT_LIGHTING",
+    "similarity_score": 0.9415,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_5_4068_2910.jpg",
+    "predicted_class": "RECESSED_DOWNLIGHT_FIXTURE_SOLID_FILL_INDICATES_NIGHT_L",
+    "similarity_score": 0.8677,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_5_4077_5428.jpg",
+    "predicted_class": "ILLUMINED_EXIT_SIGN__EMERGENCY_LIGHT_COMBO_WALL__CEILING",
+    "similarity_score": 0.7127,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_5_4079_5430.jpg",
+    "predicted_class": "ILLUMINED_EXIT_SIGN__EMERGENCY_LIGHT_COMBO_WALL__CEILING",
+    "similarity_score": 0.8494,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_5_4079_5437.jpg",
+    "predicted_class": "ILLUMINED_EXIT_SIGN__EMERGENCY_LIGHT_COMBO_WALL__CEILING",
+    "similarity_score": 0.7905,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_5_4095_2452.jpg",
+    "predicted_class": "ILLUMINED_EXIT_SIGN__EMERGENCY_LIGHT_COMBO_WALL__CEILING",
+    "similarity_score": 0.8395,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_5_4138_2218.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.8276,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_5_4151_5604.jpg",
+    "predicted_class": "ILLUMINED_EXIT_SIGN__EMERGENCY_LIGHT_COMBO_WALL__CEILING",
+    "similarity_score": 0.8079,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_5_4153_5155.jpg",
+    "predicted_class": "PUSH_BUTTON_STATION",
+    "similarity_score": 0.7483,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_5_4162_5085.jpg",
+    "predicted_class": "TRANSFORMER",
+    "similarity_score": 0.7928,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_5_4178_5466.jpg",
+    "predicted_class": "EXTERIOR_WALL_LIGHT__MOUNT_84_AFF_TO_TOP_OF_FIXTURE",
+    "similarity_score": 0.6895,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_5_4190_5462.jpg",
+    "predicted_class": "WALL_MOUNT_JUNCTION_BOX___18_AFF_UNO_OR_CABINET_MOUNT_IUNCTION_Rox",
+    "similarity_score": 0.6949,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_5_4192_5315.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.6503,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_5_4194_5322.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.4863,
+    "status": "\u274c REJECTED"
+  },
+  {
+    "file": "page_5_4201_5212.jpg",
+    "predicted_class": "TRANSFORMER001",
+    "similarity_score": 0.6873,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_5_4277_2218.jpg",
+    "predicted_class": "TRANSFORMER",
+    "similarity_score": 0.8269,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_5_4277_3084.jpg",
+    "predicted_class": "WALL_MOUNT_JUNCTION_BOX___18_AFF_UNO_OR_CABINET_MOUNT_IUNCTION_Rox",
+    "similarity_score": 0.7171,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_5_4298_4982.jpg",
+    "predicted_class": "TRANSFORMER",
+    "similarity_score": 0.7093,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_5_4302_5390.jpg",
+    "predicted_class": "TRANSFORMER",
+    "similarity_score": 0.9257,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_5_4365_5117.jpg",
+    "predicted_class": "TRANSFORMER",
+    "similarity_score": 0.8675,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_5_4478_3086.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.8745,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_5_4555_5473.jpg",
+    "predicted_class": "WALL_MOUNTED_SWITCH_LETTER_INDICATES_TYPE_SINGLE_POLE",
+    "similarity_score": 0.4901,
+    "status": "\u274c REJECTED"
+  },
+  {
+    "file": "page_5_4561_5712.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.685,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_5_4629_4653.jpg",
+    "predicted_class": "CEILING_MOUNTED_OCCUPANCYIDAYLIGHT_HARVESTING_SENSOR_SEE_LIGHTING_PLAN_E30_FOR_FURTHER_DESCRIPTION",
+    "similarity_score": 0.8398,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_5_4694_2216.jpg",
+    "predicted_class": "TRANSFORMER",
+    "similarity_score": 0.8503,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_5_4703_2213.jpg",
+    "predicted_class": "TRANSFORMER",
+    "similarity_score": 0.7959,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_5_4823_2371.jpg",
+    "predicted_class": "SPECIAL_PURPOSE_RECEPIACLE__18_AFh_UNO_Lb_OUR_DcCcDTACCCi_Doin_D_connCCTiON_7_OinnCD_cuidniCUcD",
+    "similarity_score": 0.6813,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_5_4909_3086.jpg",
+    "predicted_class": "TRANSFORMER",
+    "similarity_score": 0.9159,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_5_4942_3099.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.7866,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_5_5001_2432.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.8459,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_5_5021_5063.jpg",
+    "predicted_class": "TRANSFORMER",
+    "similarity_score": 0.8823,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_5_5044_2105.jpg",
+    "predicted_class": "SAFETY_SWITCH_POLES002",
+    "similarity_score": 0.5559,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_5_5075_5442.jpg",
+    "predicted_class": "FIRE_ALARM_PANEL__ANNUNCIATOR_60_AFF",
+    "similarity_score": 0.7343,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_5_5082_5056.jpg",
+    "predicted_class": "PANELBOARD_INDICATED_208120V_OR_240120V",
+    "similarity_score": 0.4285,
+    "status": "\u274c REJECTED"
+  },
+  {
+    "file": "page_5_5118_5390.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.8903,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_5_5118_5392.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.9017,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_5_5398_5388.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.9321,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_5_5400_4968.jpg",
+    "predicted_class": "TRANSFORMER",
+    "similarity_score": 0.8902,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_5_5438_5056.jpg",
+    "predicted_class": "TRANSFORMER001",
+    "similarity_score": 0.5314,
+    "status": "\u274c REJECTED"
+  },
+  {
+    "file": "page_5_5445_5602.jpg",
+    "predicted_class": "Grul_7_UKUND_FAULI_II_CRRUr_IERREUCF_IAULC_VVITN_WvFVVK",
+    "similarity_score": 0.6098,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_5_5648_5067.jpg",
+    "predicted_class": "TRANSFORMER",
+    "similarity_score": 0.8788,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_5_5923_5453.jpg",
+    "predicted_class": "TRANSFORMER001",
+    "similarity_score": 0.7459,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_5_6101_5270.jpg",
+    "predicted_class": "FIRE_ALARM_PANEL__ANNUNCIATOR_60_AFF",
+    "similarity_score": 0.7533,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_5_6103_4695.jpg",
+    "predicted_class": "THERMOSTAT",
+    "similarity_score": 0.7417,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_5_6105_5270.jpg",
+    "predicted_class": "SAFETY_SWITCH_POLES_NOTED_F_INDICATES_Ocd_07C_ONOtD",
+    "similarity_score": 0.6588,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_5_6110_4698.jpg",
+    "predicted_class": "FIRE_ALARM_PANEL__ANNUNCIATOR_60_AFF",
+    "similarity_score": 0.7008,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_5_6117_3413.jpg",
+    "predicted_class": "WALL_MOUNTED_SWITCH_LETTER_INDICATES_TYPE_SINGLE_POLE",
+    "similarity_score": 0.6609,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_5_6119_3410.jpg",
+    "predicted_class": "WALL_MOUNTED_SWITCH_LETTER_INDICATES_TYPE_SINGLE_POLE",
+    "similarity_score": 0.7085,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_5_6148_3449.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.9847,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_5_6150_3773.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.9684,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_5_6150_4096.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.9664,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_5_6252_559.jpg",
+    "predicted_class": "THERMOSTAT",
+    "similarity_score": 0.7789,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_5_6317_3372.jpg",
+    "predicted_class": "CEILING_MOUNT_JUNCTION_BOX",
+    "similarity_score": 0.7379,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_5_6319_3370.jpg",
+    "predicted_class": "CEILING_MOUNT_JUNCTION_BOX",
+    "similarity_score": 0.7225,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_5_6358_4571.jpg",
+    "predicted_class": "FIRE_ALARM_PANEL__ANNUNCIATOR_60_AFF",
+    "similarity_score": 0.8079,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_5_6360_4387.jpg",
+    "predicted_class": "QUARD_RECEPTACLE00009",
+    "similarity_score": 0.6791,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_5_6362_4389.jpg",
+    "predicted_class": "GFCI_7_GROUND_FAULT_INTERRUPTER_RECEPTACLE0009",
+    "similarity_score": 0.8571,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_5_6473_3449.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.9712,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_5_6473_3773.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.9683,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_5_6473_4096.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.9793,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_5_6504_4995.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.7809,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_5_6640_5273.jpg",
+    "predicted_class": "SAFETY_SWITCH_POLES_NOTED_F_INDICATES_Ocd_07C_ONOtD",
+    "similarity_score": 0.9466,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_5_6680_5579.jpg",
+    "predicted_class": "TRANSFORMER",
+    "similarity_score": 0.9129,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_5_6685_4346.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.8962,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_5_6685_5579.jpg",
+    "predicted_class": "THERMOSTAT",
+    "similarity_score": 0.8329,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_5_6712_331.jpg",
+    "predicted_class": "SPECIAL_PURPOSE_RECEPIACLE__18_AFh_UNO_Lb_OUR_DcCcDTACCCi_Doin_D_connCCTiON_7_OinnCD_cuidniCUcD",
+    "similarity_score": 0.6574,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_5_6732_1681.jpg",
+    "predicted_class": "GFCI_7_GROUND_FAULT_INTERRUPTER_RECEPTACLE006",
+    "similarity_score": 0.6039,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_5_6761_541.jpg",
+    "predicted_class": "TRANSFORMER",
+    "similarity_score": 0.8506,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_5_6761_543.jpg",
+    "predicted_class": "WALL_MOUNT_JUNCTION_BOX___18_AFF_UNO_OR_CABINET_MOUNT_IUNCTION_Rox",
+    "similarity_score": 0.7675,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_5_6761_545.jpg",
+    "predicted_class": "WALL_MOUNT_JUNCTION_BOX___18_AFF_UNO_OR_CABINET_MOUNT_IUNCTION_Rox",
+    "similarity_score": 0.7738,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_5_6770_1690.jpg",
+    "predicted_class": "WALL_MOUNTED_SWITCH_LETTER_INDICATES_TYPE_SINGLE_POLE",
+    "similarity_score": 0.7399,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_5_6773_1656.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.8309,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_5_6786_1832.jpg",
+    "predicted_class": "WALL_MOUNT_JUNCTION_BOX0008",
+    "similarity_score": 0.8897,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_5_6795_3449.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.9833,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_5_6795_4096.jpg",
+    "predicted_class": "GFCI_7_GROUND_FAULT_INTERRUPTER_RECEPTACLE_18_AFF_UNO",
+    "similarity_score": 0.71,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_5_6795_6411.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.96,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_5_6797_3773.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.9678,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_5_6797_5764.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.9653,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_5_6797_6086.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.9641,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_5_6863_4499.jpg",
+    "predicted_class": "WALL_MOUNT_JUNCTION_BOX___18_AFF_UNO_OR_CABINET_MOUNT_IUNCTION_Rox",
+    "similarity_score": 0.721,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_5_6912_5453.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.8044,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_5_6928_4502.jpg",
+    "predicted_class": "WALL_MOUNT_JUNCTION_BOX___18_AFF_UNO_OR_CABINET_MOUNT_IUNCTION_Rox",
+    "similarity_score": 0.7228,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_5_6953_3372.jpg",
+    "predicted_class": "QUADRUPLEX_RECEPTACLE_7_18_AFF_UNO",
+    "similarity_score": 0.7524,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_5_6953_3374.jpg",
+    "predicted_class": "EXTERIOR_REMOTE_EGRESS_HEAD",
+    "similarity_score": 0.6198,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_5_6962_5453.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.8111,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_5_7005_6361.jpg",
+    "predicted_class": "CEILING_MOUNT_JUNCTION_BOX",
+    "similarity_score": 0.8961,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_5_7036_3370.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.7822,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_5_7117_4096.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.5839,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_5_7120_3449.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.9366,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_5_7120_3773.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.9891,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_5_7120_5762.jpg",
+    "predicted_class": "GFCI_7_GROUND_FAULT_INTERRUPTER_RECEPTACLE_18_AFF_UNO",
+    "similarity_score": 0.5678,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_5_7120_6413.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.9509,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_5_7122_6089.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.9581,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_5_7253_4754.jpg",
+    "predicted_class": "SPECIAL_PURPOSE_RECEPIACLE__18_AFh_UNO_Lb_OUR_DcCcDTACCCi_Doin_D_connCCTiON_7_OinnCD_cuidniCUcD",
+    "similarity_score": 0.6923,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_5_7415_1217.jpg",
+    "predicted_class": "WALL_MOUNT_JUNCTION_BOX0008",
+    "similarity_score": 0.7285,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_5_7444_3451.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.9817,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_5_7444_3773.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.9788,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_5_7444_4096.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.9798,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_5_7446_6411.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.9625,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_5_7449_5762.jpg",
+    "predicted_class": "GFCI_7_GROUND_FAULT_INTERRUPTER_RECEPTACLE_18_AFF_UNO",
+    "similarity_score": 0.5956,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_5_7541_5340.jpg",
+    "predicted_class": "ILLUMINED_EXIT_SIGN__EMERGENCY_LIGHT_COMBO_WALL__CEILING",
+    "similarity_score": 0.8557,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_5_7582_1264.jpg",
+    "predicted_class": "TRANSFORMER",
+    "similarity_score": 0.7959,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_5_7591_3374.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.8783,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_5_7766_3449.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.979,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_5_7766_3773.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.9787,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_5_7769_4096.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.9712,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_5_7769_5762.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.9575,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_5_7769_6086.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.9598,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_5_7769_6411.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.9693,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_5_7798_4763.jpg",
+    "predicted_class": "RECESSED_DOWNLIGHT_FIXTURE_SOLID_FILL_INDICATES_NIGHT_L",
+    "similarity_score": 0.6936,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_5_7798_5194.jpg",
+    "predicted_class": "MOTOR_CONNECTION",
+    "similarity_score": 0.5591,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_5_8186_3043.jpg",
+    "predicted_class": "ILLUMINED_EXIT_SIGN__EMERGENCY_LIGHT_COMBO_WALL__CEILING",
+    "similarity_score": 0.609,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_5_8188_2389.jpg",
+    "predicted_class": "CEILING_MOUNT_JUNCTION_BOX",
+    "similarity_score": 0.7262,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_6_10115_2049.jpg",
+    "predicted_class": "TRANSFORMER",
+    "similarity_score": 0.6577,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_6_10115_6645.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.9069,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_6_10115_946.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.8773,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_6_10117_1654.jpg",
+    "predicted_class": "QUADRUPLEX_RECEPTACLE_7_18_AFF_UNO",
+    "similarity_score": 0.4424,
+    "status": "\u274c REJECTED"
+  },
+  {
+    "file": "page_6_10117_6224.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.8995,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_6_1548_4903.jpg",
+    "predicted_class": "TRANSFORMER",
+    "similarity_score": 0.6347,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_6_1579_6470.jpg",
+    "predicted_class": "SPECIAL_PURPOSE_RECEPIACLE__18_AFh_UNO_Lb_OUR_DcCcDTACCCi_Doin_D_connCCTiON_7_OinnCD_cuidniCUcD",
+    "similarity_score": 0.4439,
+    "status": "\u274c REJECTED"
+  },
+  {
+    "file": "page_6_1582_6560.jpg",
+    "predicted_class": "WALL_MOUNTED_SWITCH_LETTER_INDICATES_TYPE_SINGLE_POLE",
+    "similarity_score": 0.4547,
+    "status": "\u274c REJECTED"
+  },
+  {
+    "file": "page_6_1832_315.jpg",
+    "predicted_class": "FIRE_ALARM_PANEL__ANNUNCIATOR_60_AFF",
+    "similarity_score": 0.7082,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_6_1852_5543.jpg",
+    "predicted_class": "QUADRUPLEX_RECEPTACLE_7_18_AFF_UNO",
+    "similarity_score": 0.7811,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_6_1902_5406.jpg",
+    "predicted_class": "QUADRUPLEX_RECEPTACLE_7_18_AFF_UNO",
+    "similarity_score": 0.7211,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_6_1904_5406.jpg",
+    "predicted_class": "QUADRUPLEX_RECEPTACLE_7_18_AFF_UNO",
+    "similarity_score": 0.6884,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_6_1924_5530.jpg",
+    "predicted_class": "SPECIAL_PURPOSE_RECEPIACLE__18_AFh_UNO_Lb_OUR_DcCcDTACCCi_Doin_D_connCCTiON_7_OinnCD_cuidniCUcD",
+    "similarity_score": 0.5077,
+    "status": "\u274c REJECTED"
+  },
+  {
+    "file": "page_6_1933_5532.jpg",
+    "predicted_class": "ILLUMINED_EXIT_SIGN__EMERGENCY_LIGHT_COMBO_WALL__CEILING",
+    "similarity_score": 0.7653,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_6_1940_5852.jpg",
+    "predicted_class": "ILLUMINED_EXIT_SIGN__EMERGENCY_LIGHT_COMBO_WALL__CEILING",
+    "similarity_score": 0.8428,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_6_1940_6064.jpg",
+    "predicted_class": "TRANSFORMER",
+    "similarity_score": 0.8814,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_6_1947_5541.jpg",
+    "predicted_class": "GFCI_7_GROUND_FAULT_INTERRUPTER_RECEPTACLE0009",
+    "similarity_score": 0.5591,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_6_1990_3956.jpg",
+    "predicted_class": "TRANSFORMER",
+    "similarity_score": 0.7286,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_6_1992_3884.jpg",
+    "predicted_class": "WALL_MOUNT_JUNCTION_BOX___18_AFF_UNO_OR_CABINET_MOUNT_IUNCTION_Rox",
+    "similarity_score": 0.7142,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_6_2001_6283.jpg",
+    "predicted_class": "THERMOSTAT",
+    "similarity_score": 0.7476,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_6_2026_1212.jpg",
+    "predicted_class": "WALL_MOUNT_JUNCTION_BOX___18_AFF_UNO_OR_CABINET_MOUNT_IUNCTION_Rox",
+    "similarity_score": 0.6852,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_6_2035_4103.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.9321,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_6_2037_3320.jpg",
+    "predicted_class": "RECESSED_DOWNLIGHT_FIXTURE_SOLID_FILL_INDICATES_NIGHT_L",
+    "similarity_score": 0.815,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_6_2037_3807.jpg",
+    "predicted_class": "TRANSFORMER",
+    "similarity_score": 0.7779,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_6_2051_4028.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.8994,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_6_2055_3737.jpg",
+    "predicted_class": "TRANSFORMER",
+    "similarity_score": 0.9001,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_6_2057_4100.jpg",
+    "predicted_class": "WALL_MOUNTED_SWITCH_LETTER_INDICATES_TYPE_SINGLE_POLE",
+    "similarity_score": 0.8183,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_6_2506_3884.jpg",
+    "predicted_class": "QUARD_RECEPTACLE00009",
+    "similarity_score": 0.6772,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_6_2551_4759.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.8884,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_6_261_2152.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.6349,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_6_2655_3446.jpg",
+    "predicted_class": "FIRE_ALARM_PANEL__ANNUNCIATOR_60_AFF",
+    "similarity_score": 0.8492,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_6_265_3043.jpg",
+    "predicted_class": "FIRE_ALARM_PANEL__ANNUNCIATOR_60_AFF",
+    "similarity_score": 0.8215,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_6_2765_4759.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.8835,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_6_2794_5356.jpg",
+    "predicted_class": "TRANSFORMER",
+    "similarity_score": 0.984,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_6_2806_5029.jpg",
+    "predicted_class": "FIRE_ALARM_PANEL__ANNUNCIATOR_60_AFF",
+    "similarity_score": 0.5452,
+    "status": "\u274c REJECTED"
+  },
+  {
+    "file": "page_6_2806_5031.jpg",
+    "predicted_class": "SPECIAL_PURPOSE_RECEPIACLE__18_AFh_UNO_Lb_OUR_DcCcDTACCCi_Doin_D_connCCTiON_7_OinnCD_cuidniCUcD",
+    "similarity_score": 0.7101,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_6_2835_4756.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.819,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_6_2875_3879.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.7546,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_6_2882_3882.jpg",
+    "predicted_class": "QUARD_RECEPTACLE00009",
+    "similarity_score": 0.6947,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_6_2981_4759.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.863,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_6_3008_5354.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.9067,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_6_3011_5144.jpg",
+    "predicted_class": "TRANSFORMER",
+    "similarity_score": 0.8383,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_6_3013_730.jpg",
+    "predicted_class": "SPECIAL_PURPOSE_RECEPIACLE__18_AFh_UNO_Lb_OUR_DcCcDTACCCi_Doin_D_connCCTiON_7_OinnCD_cuidniCUcD",
+    "similarity_score": 0.5921,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_6_3054_4759.jpg",
+    "predicted_class": "EXTERIOR_WALL_LIGHT__MOUNT_84_AFF_TO_TOP_OF_FIXTURE",
+    "similarity_score": 0.8321,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_6_3196_5363.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.9321,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_6_3198_4759.jpg",
+    "predicted_class": "TRANSFORMER",
+    "similarity_score": 0.9262,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_6_3202_5151.jpg",
+    "predicted_class": "WALL_MOUNT_JUNCTION_BOX___18_AFF_UNO_OR_CABINET_MOUNT_IUNCTION_Rox",
+    "similarity_score": 0.7209,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_6_3214_3884.jpg",
+    "predicted_class": "TRANSFORMER",
+    "similarity_score": 0.8444,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_6_3220_2078.jpg",
+    "predicted_class": "FIRE_ALARM_PANEL__ANNUNCIATOR_60_AFF",
+    "similarity_score": 0.9097,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_6_3227_2074.jpg",
+    "predicted_class": "FIRE_ALARM_PANEL__ANNUNCIATOR_60_AFF",
+    "similarity_score": 0.8591,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_6_3241_3879.jpg",
+    "predicted_class": "TRANSFORMER",
+    "similarity_score": 0.7818,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_6_3270_4993.jpg",
+    "predicted_class": "QUARD_RECEPTACLE003",
+    "similarity_score": 0.5522,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_6_3394_5040.jpg",
+    "predicted_class": "ILLUMINED_EXIT_SIGN__EMERGENCY_LIGHT_COMBO_WALL__CEILING",
+    "similarity_score": 0.7182,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_6_3396_5043.jpg",
+    "predicted_class": "ILLUMINED_EXIT_SIGN__EMERGENCY_LIGHT_COMBO_WALL__CEILING",
+    "similarity_score": 0.8092,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_6_3398_5088.jpg",
+    "predicted_class": "TRANSFORMER",
+    "similarity_score": 0.8461,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_6_3416_4754.jpg",
+    "predicted_class": "ILLUMINED_EXIT_SIGN__EMERGENCY_LIGHT_COMBO_WALL__CEILING",
+    "similarity_score": 0.7997,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_6_3428_3879.jpg",
+    "predicted_class": "TRANSFORMER",
+    "similarity_score": 0.8621,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_6_3430_3951.jpg",
+    "predicted_class": "TRANSFORMER",
+    "similarity_score": 0.9044,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_6_3430_4024.jpg",
+    "predicted_class": "TRANSFORMER",
+    "similarity_score": 0.9044,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_6_3430_4093.jpg",
+    "predicted_class": "TRANSFORMER",
+    "similarity_score": 0.9174,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_6_3430_4096.jpg",
+    "predicted_class": "TRANSFORMER",
+    "similarity_score": 0.9318,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_6_3434_5079.jpg",
+    "predicted_class": "EXTERIOR_REMOTE_EGRESS_HEAD",
+    "similarity_score": 0.8085,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_6_3439_3807.jpg",
+    "predicted_class": "WALL_MOUNT_JUNCTION_BOX___18_AFF_UNO_OR_CABINET_MOUNT_IUNCTION_Rox",
+    "similarity_score": 0.7578,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_6_3480_5365.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.938,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_6_3500_3812.jpg",
+    "predicted_class": "TRANSFORMER",
+    "similarity_score": 0.9541,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_6_3520_3446.jpg",
+    "predicted_class": "FIRE_ALARM_PANEL__ANNUNCIATOR_60_AFF",
+    "similarity_score": 0.8067,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_6_3696_3803.jpg",
+    "predicted_class": "SPECIAL_PURPOSE_RECEPIACLE__18_AFh_UNO_Lb_OUR_DcCcDTACCCi_Doin_D_connCCTiON_7_OinnCD_cuidniCUcD",
+    "similarity_score": 0.797,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_6_3696_3882.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.7414,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_6_3996_3947.jpg",
+    "predicted_class": "TRANSFORMER",
+    "similarity_score": 0.7583,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_6_4009_3809.jpg",
+    "predicted_class": "FIRE_ALARM_PANEL__ANNUNCIATOR_60_AFF",
+    "similarity_score": 0.6777,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_6_4045_4026.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.8805,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_6_4070_3807.jpg",
+    "predicted_class": "TRANSFORMER",
+    "similarity_score": 0.8264,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_6_4108_4026.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.9467,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_6_4248_1294.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.8715,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_6_4248_1404.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.86,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_6_4250_1185.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.8715,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_6_4250_1510.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.8804,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_6_4250_1618.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.8833,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_6_4300_3882.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.738,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_6_4300_3956.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.7601,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_6_4302_4024.jpg",
+    "predicted_class": "DATA_OR_TELEPHONE_OUTLET",
+    "similarity_score": 0.8542,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_6_4313_3812.jpg",
+    "predicted_class": "TRANSFORMER",
+    "similarity_score": 0.9164,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_6_4350_5092.jpg",
+    "predicted_class": "MOTOR_CONNECTION",
+    "similarity_score": 0.7594,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_6_4372_3816.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.7558,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_6_4372_4098.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.8249,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_6_4374_3879.jpg",
+    "predicted_class": "FIRE_ALARM_PANEL__ANNUNCIATOR_60_AFF",
+    "similarity_score": 0.695,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_6_4374_3882.jpg",
+    "predicted_class": "DATA_OR_TELEPHONE_OUTLET",
+    "similarity_score": 0.8538,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_6_4604_4098.jpg",
+    "predicted_class": "TRANSFORMER",
+    "similarity_score": 0.8553,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_6_4692_4093.jpg",
+    "predicted_class": "ILLUMINED_EXIT_SIGN__EMERGENCY_LIGHT_COMBO_WALL__CEILING",
+    "similarity_score": 0.8318,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_6_4710_4759.jpg",
+    "predicted_class": "EXTERIOR_WALL_LIGHT__MOUNT_84_AFF_TO_TOP_OF_FIXTURE",
+    "similarity_score": 0.8966,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_6_4760_4409.jpg",
+    "predicted_class": "SPECIAL_PURPOSE_RECEPIACLE__18_AFh_UNO_Lb_OUR_DcCcDTACCCi_Doin_D_connCCTiON_7_OinnCD_cuidniCUcD",
+    "similarity_score": 0.5401,
+    "status": "\u274c REJECTED"
+  },
+  {
+    "file": "page_6_4823_3816.jpg",
+    "predicted_class": "WALL_MOUNTED_SWITCH_LETTER_INDICATES_TYPE_SINGLE_POLE",
+    "similarity_score": 0.8371,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_6_5242_5428.jpg",
+    "predicted_class": "FIRE_ALARM_PANEL__ANNUNCIATOR_60_AFF",
+    "similarity_score": 0.6858,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_6_5292_5462.jpg",
+    "predicted_class": "FIRE_ALARM_PANEL__ANNUNCIATOR_60_AFF",
+    "similarity_score": 0.7785,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_6_5323_5462.jpg",
+    "predicted_class": "FIRE_ALARM_PANEL__ANNUNCIATOR_60_AFF",
+    "similarity_score": 0.8149,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_6_6272_6474.jpg",
+    "predicted_class": "2X4_LED_LAY_IN_LIGHTING_FIXTURE_SOLID_FILL_INDICATES_NIGHT_LIGHTING",
+    "similarity_score": 0.5139,
+    "status": "\u274c REJECTED"
+  },
+  {
+    "file": "page_6_6414_730.jpg",
+    "predicted_class": "Grul_7_UKUND_FAULI_II_CRRUr_IERREUCF_IAULC_VVITN_WvFVVK",
+    "similarity_score": 0.5946,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_6_6502_1321.jpg",
+    "predicted_class": "WALL_MOUNTED_SWITCH_LETTER_INDICATES_TYPE_SINGLE_POLE",
+    "similarity_score": 0.6707,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_6_6727_1643.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.8382,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_6_6851_1375.jpg",
+    "predicted_class": "WALL_MOUNTED_SWITCH_LETTER_INDICATES_TYPE_SINGLE_POLE",
+    "similarity_score": 0.8335,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_6_6944_5457.jpg",
+    "predicted_class": "SAFETY_SWITCH_POLES002",
+    "similarity_score": 0.686,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_6_6953_5561.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.9361,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_6_7088_5579.jpg",
+    "predicted_class": "TRANSFORMER",
+    "similarity_score": 0.8909,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_6_7142_5599.jpg",
+    "predicted_class": "GFCI_7_GROUND_FAULT_INTERRUPTER_RECEPTACLE_003",
+    "similarity_score": 0.8552,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_6_7280_1535.jpg",
+    "predicted_class": "TRANSFORMER",
+    "similarity_score": 0.8234,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_6_7286_1591.jpg",
+    "predicted_class": "TRANSFORMER",
+    "similarity_score": 0.9375,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_6_7286_861.jpg",
+    "predicted_class": "TRANSFORMER",
+    "similarity_score": 0.943,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_6_7410_5250.jpg",
+    "predicted_class": "TRANSFORMER",
+    "similarity_score": 0.8169,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_6_7431_6001.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.8904,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_6_7440_6001.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.9245,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_6_7485_5996.jpg",
+    "predicted_class": "EXTERIOR_WALL_LIGHT__MOUNT_84_AFF_TO_TOP_OF_FIXTURE",
+    "similarity_score": 0.7329,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_6_7532_5293.jpg",
+    "predicted_class": "TRANSFORMER001",
+    "similarity_score": 0.7061,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_6_7534_6181.jpg",
+    "predicted_class": "SPECIAL_PURPOSE_RECEPIACLE__18_AFh_UNO_Lb_OUR_DcCcDTACCCi_Doin_D_connCCTiON_7_OinnCD_cuidniCUcD",
+    "similarity_score": 0.7987,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_6_7609_5534.jpg",
+    "predicted_class": "FIRE_ALARM_PANEL__ANNUNCIATOR_60_AFF",
+    "similarity_score": 0.6413,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_6_7654_5651.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.917,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_6_7661_5654.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.8995,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_6_7762_5647.jpg",
+    "predicted_class": "QUARD_RECEPTACLE00009",
+    "similarity_score": 0.7857,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_6_8087_1052.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.8856,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_6_8087_946.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.9088,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_6_8109_1052.jpg",
+    "predicted_class": "WALL_MOUNTED_SWITCH_LETTER_INDICATES_TYPE_SINGLE_POLE",
+    "similarity_score": 0.7272,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_7_10106_6041.jpg",
+    "predicted_class": "TRANSFORMER",
+    "similarity_score": 0.8646,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_7_10115_2049.jpg",
+    "predicted_class": "TRANSFORMER",
+    "similarity_score": 0.6577,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_7_10115_6645.jpg",
+    "predicted_class": "2X4_LED_LAY_IN_LIGHTING_FIXTURE_SOLID_FILL_INDICATES_NIGHT_LIGHTING",
+    "similarity_score": 0.8778,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_7_10115_946.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.8773,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_7_10117_1654.jpg",
+    "predicted_class": "QUADRUPLEX_RECEPTACLE_7_18_AFF_UNO",
+    "similarity_score": 0.4424,
+    "status": "\u274c REJECTED"
+  },
+  {
+    "file": "page_7_1390_6452.jpg",
+    "predicted_class": "PANELBOARD_INDICATED_208120V_OR_240120V",
+    "similarity_score": 0.9335,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_7_1401_6528.jpg",
+    "predicted_class": "SAFETY_SWITCH_POLES_NOTED_F_INDICATES_Ocd_07C_ONOtD",
+    "similarity_score": 0.8279,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_7_1404_6458.jpg",
+    "predicted_class": "PANELBOARD_INDICATED_208120V_OR_240120V",
+    "similarity_score": 0.9295,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_7_1406_6524.jpg",
+    "predicted_class": "SAFETY_SWITCH_POLES_NOTED_F_INDICATES_Ocd_07C_ONOtD",
+    "similarity_score": 0.8279,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_7_1465_6454.jpg",
+    "predicted_class": "TRANSFORMER",
+    "similarity_score": 0.6566,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_7_261_2152.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.6349,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_7_265_3043.jpg",
+    "predicted_class": "FIRE_ALARM_PANEL__ANNUNCIATOR_60_AFF",
+    "similarity_score": 0.8215,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_7_2713_1503.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.5791,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_7_2767_1487.jpg",
+    "predicted_class": "TRANSFORMER",
+    "similarity_score": 0.8437,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_7_2889_2076.jpg",
+    "predicted_class": "ILLUMINED_EXIT_SIGN__EMERGENCY_LIGHT_COMBO_WALL__CEILING",
+    "similarity_score": 0.8041,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_7_2891_2191.jpg",
+    "predicted_class": "ILLUMINED_EXIT_SIGN__EMERGENCY_LIGHT_COMBO_WALL__CEILING",
+    "similarity_score": 0.8719,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_7_2894_5457.jpg",
+    "pred": "ERROR",
+    "score": 0,
+    "status": "BLANK"
+  },
+  {
+    "file": "page_7_2900_2362.jpg",
+    "predicted_class": "RECESSED_DOWNLIGHT_FIXTURE_SOLID_FILL_INDICATES_NIGHT_L",
+    "similarity_score": 0.8323,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_7_3049_3018.jpg",
+    "predicted_class": "TRANSFORMER",
+    "similarity_score": 0.8133,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_7_3051_2910.jpg",
+    "predicted_class": "ILLUMINED_EXIT_SIGN__EMERGENCY_LIGHT_COMBO_WALL__CEILING",
+    "similarity_score": 0.7128,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_7_3058_2292.jpg",
+    "predicted_class": "TRANSFORMER",
+    "similarity_score": 0.7692,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_7_3096_5539.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.7302,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_7_3119_4450.jpg",
+    "predicted_class": "MOTOR_CONNECTION",
+    "similarity_score": 0.883,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_7_3191_4515.jpg",
+    "predicted_class": "GFCI_7_GROUND_FAULT_INTERRUPTER_RECEPTACLE0009",
+    "similarity_score": 0.4154,
+    "status": "\u274c REJECTED"
+  },
+  {
+    "file": "page_7_3563_3931.jpg",
+    "predicted_class": "DUPLEX_RECEPTACLE",
+    "similarity_score": 0.5302,
+    "status": "\u274c REJECTED"
+  },
+  {
+    "file": "page_7_3806_2574.jpg",
+    "predicted_class": "FIRE_ALARM_PANEL__ANNUNCIATOR_60_AFF",
+    "similarity_score": 0.7609,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_7_3975_2130.jpg",
+    "predicted_class": "RECESSED_DOWNLIGHT_FIXTURE_SOLID_FILL_INDICATES_NIGHT_L",
+    "similarity_score": 0.7515,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_7_4000_2867.jpg",
+    "predicted_class": "SPECIAL_PURPOSE_RECEPIACLE__18_AFh_UNO_Lb_OUR_DcCcDTACCCi_Doin_D_connCCTiON_7_OinnCD_cuidniCUcD",
+    "similarity_score": 0.6239,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_7_4086_4186.jpg",
+    "predicted_class": "QUARD_RECEPTACLE00009",
+    "similarity_score": 0.7954,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_7_4390_1390.jpg",
+    "predicted_class": "CEILING_MOUNT_JUNCTION_BOX",
+    "similarity_score": 0.5084,
+    "status": "\u274c REJECTED"
+  },
+  {
+    "file": "page_7_4440_1330.jpg",
+    "predicted_class": "ILLUMINED_EXIT_SIGN__EMERGENCY_LIGHT_COMBO_WALL__CEILING",
+    "similarity_score": 0.8346,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_7_4440_1409.jpg",
+    "predicted_class": "SPECIAL_PURPOSE_RECEPIACLE__18_AFh_UNO_Lb_OUR_DcCcDTACCCi_Doin_D_connCCTiON_7_OinnCD_cuidniCUcD",
+    "similarity_score": 0.7425,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_7_4440_5419.jpg",
+    "predicted_class": "EXTERIOR_REMOTE_EGRESS_HEAD",
+    "similarity_score": 0.5526,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_7_7201_5349.jpg",
+    "predicted_class": "TRANSFORMER",
+    "similarity_score": 0.7866,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_7_7203_5034.jpg",
+    "predicted_class": "EXTERIOR_WALL_LIGHT__MOUNT_84_AFF_TO_TOP_OF_FIXTURE",
+    "similarity_score": 0.6884,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_7_7203_6213.jpg",
+    "predicted_class": "TRANSFORMER",
+    "similarity_score": 0.7378,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_7_7250_4459.jpg",
+    "predicted_class": "WALL_MOUNTED_SWITCH_LETTER_INDICATES_TYPE_SINGLE_POLE",
+    "similarity_score": 0.7115,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_7_7670_5798.jpg",
+    "predicted_class": "SPECIAL_PURPOSE_RECEPIACLE__18_AFh_UNO_Lb_OUR_DcCcDTACCCi_Doin_D_connCCTiON_7_OinnCD_cuidniCUcD",
+    "similarity_score": 0.8363,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_7_7791_6298.jpg",
+    "predicted_class": "THERMOSTAT",
+    "similarity_score": 0.7507,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_7_7800_5000.jpg",
+    "predicted_class": "SPECIAL_PURPOSE_RECEPIACLE__18_AFh_UNO_Lb_OUR_DcCcDTACCCi_Doin_D_connCCTiON_7_OinnCD_cuidniCUcD",
+    "similarity_score": 0.9141,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_7_7814_4892.jpg",
+    "predicted_class": "TRANSFORMER",
+    "similarity_score": 0.8206,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_7_7832_6177.jpg",
+    "predicted_class": "FIRE_ALARM_PANEL__ANNUNCIATOR_60_AFF",
+    "similarity_score": 0.9191,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_7_7992_5902.jpg",
+    "predicted_class": "FIRE_ALARM_PANEL__ANNUNCIATOR_60_AFF",
+    "similarity_score": 0.7925,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_7_8084_5726.jpg",
+    "predicted_class": "SPECIAL_PURPOSE_RECEPIACLE__18_AFh_UNO_Lb_OUR_DcCcDTACCCi_Doin_D_connCCTiON_7_OinnCD_cuidniCUcD",
+    "similarity_score": 0.7574,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_7_8091_5728.jpg",
+    "predicted_class": "SPECIAL_PURPOSE_RECEPIACLE__18_AFh_UNO_Lb_OUR_DcCcDTACCCi_Doin_D_connCCTiON_7_OinnCD_cuidniCUcD",
+    "similarity_score": 0.7668,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_7_8105_5007.jpg",
+    "predicted_class": "TRANSFORMER",
+    "similarity_score": 0.8075,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_7_8109_6303.jpg",
+    "predicted_class": "RECESSED_DOWNLIGHT_FIXTURE_SOLID_FILL_INDICATES_NIGHT_L",
+    "similarity_score": 0.7273,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_7_8125_5034.jpg",
+    "predicted_class": "TRANSFORMER",
+    "similarity_score": 0.8542,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_7_8132_6222.jpg",
+    "predicted_class": "SPECIAL_PURPOSE_RECEPIACLE__18_AFh_UNO_Lb_OUR_DcCcDTACCCi_Doin_D_connCCTiON_7_OinnCD_cuidniCUcD",
+    "similarity_score": 0.925,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_7_8138_4459.jpg",
+    "predicted_class": "FIRE_ALARM_PANEL__ANNUNCIATOR_60_AFF",
+    "similarity_score": 0.7478,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_7_8817_5980.jpg",
+    "predicted_class": "SPECIAL_PURPOSE_RECEPIACLE__18_AFh_UNO_Lb_OUR_DcCcDTACCCi_Doin_D_connCCTiON_7_OinnCD_cuidniCUcD",
+    "similarity_score": 0.8111,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_7_9878_6643.jpg",
+    "predicted_class": "PANELBOARD_INDICATED_208120V_OR_240120V",
+    "similarity_score": 0.7618,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_8_10108_6316.jpg",
+    "predicted_class": "ILLUMINED_EXIT_SIGN__EMERGENCY_LIGHT_COMBO_WALL__CEILING",
+    "similarity_score": 0.7005,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_8_10115_2049.jpg",
+    "predicted_class": "TRANSFORMER",
+    "similarity_score": 0.6577,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_8_10115_946.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.8773,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_8_10117_1654.jpg",
+    "predicted_class": "QUADRUPLEX_RECEPTACLE_7_18_AFF_UNO",
+    "similarity_score": 0.4424,
+    "status": "\u274c REJECTED"
+  },
+  {
+    "file": "page_8_10129_6645.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.9127,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_8_1034_2430.jpg",
+    "predicted_class": "TRANSFORMER",
+    "similarity_score": 0.8729,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_8_1052_5464.jpg",
+    "predicted_class": "FIRE_ALARM_PANEL__ANNUNCIATOR_60_AFF",
+    "similarity_score": 0.7953,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_8_261_2152.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.6349,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_8_265_3043.jpg",
+    "predicted_class": "FIRE_ALARM_PANEL__ANNUNCIATOR_60_AFF",
+    "similarity_score": 0.8215,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_8_4063_5076.jpg",
+    "predicted_class": "WALL_MOUNTED_SWITCH_LETTER_INDICATES_TYPE_SINGLE_POLE",
+    "similarity_score": 0.574,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_8_6090_6219.jpg",
+    "predicted_class": "FIRE_ALARM_PANEL__ANNUNCIATOR_60_AFF",
+    "similarity_score": 0.8577,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_8_6101_6285.jpg",
+    "predicted_class": "PUSH_BUTTON_STATION",
+    "similarity_score": 0.7236,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_8_6180_6400.jpg",
+    "predicted_class": "TRANSFORMER",
+    "similarity_score": 0.825,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_8_7077_2878.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.8055,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_8_7086_5620.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.9524,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_8_7699_3316.jpg",
+    "predicted_class": "WALL_MOUNTED_SWITCH_LETTER_INDICATES_TYPE_SINGLE_POLE",
+    "similarity_score": 0.7952,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_8_9123_1260.jpg",
+    "predicted_class": "WALL_MOUNT_JUNCTION_BOX___18_AFF_UNO_OR_CABINET_MOUNT_IUNCTION_Rox",
+    "similarity_score": 0.6593,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_8_9126_1429.jpg",
+    "predicted_class": "FIRE_ALARM_PANEL__ANNUNCIATOR_60_AFF",
+    "similarity_score": 0.8169,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_8_9166_1433.jpg",
+    "predicted_class": "FIRE_ALARM_PANEL__ANNUNCIATOR_60_AFF",
+    "similarity_score": 0.8769,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_9_10115_2049.jpg",
+    "predicted_class": "TRANSFORMER",
+    "similarity_score": 0.6577,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_9_10115_946.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.8773,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_9_10117_1654.jpg",
+    "predicted_class": "QUADRUPLEX_RECEPTACLE_7_18_AFF_UNO",
+    "similarity_score": 0.4424,
+    "status": "\u274c REJECTED"
+  },
+  {
+    "file": "page_9_10129_6645.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.9127,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_9_1246_6165.jpg",
+    "predicted_class": "TRANSFORMER",
+    "similarity_score": 0.7143,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_9_1492_5329.jpg",
+    "predicted_class": "WALL_MOUNTED_SWITCH_LETTER_INDICATES_TYPE_SINGLE_POLE",
+    "similarity_score": 0.8046,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_9_1794_1726.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.6517,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_9_2062_1564.jpg",
+    "predicted_class": "WALL_MOUNTED_SWITCH_LETTER_INDICATES_TYPE_SINGLE_POLE",
+    "similarity_score": 0.6612,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_9_2138_2630.jpg",
+    "predicted_class": "TRANSFORMER",
+    "similarity_score": 0.7781,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_9_2161_1810.jpg",
+    "predicted_class": "FIRE_ALARM_PANEL__ANNUNCIATOR_60_AFF",
+    "similarity_score": 0.6098,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_9_2303_2630.jpg",
+    "predicted_class": "SPECIAL_PURPOSE_RECEPIACLE__18_AFh_UNO_Lb_OUR_DcCcDTACCCi_Doin_D_connCCTiON_7_OinnCD_cuidniCUcD",
+    "similarity_score": 0.7479,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_9_2305_2630.jpg",
+    "predicted_class": "SPECIAL_PURPOSE_RECEPIACLE__18_AFh_UNO_Lb_OUR_DcCcDTACCCi_Doin_D_connCCTiON_7_OinnCD_cuidniCUcD",
+    "similarity_score": 0.7479,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_9_2436_2630.jpg",
+    "predicted_class": "WALL_MOUNTED_SWITCH_LETTER_INDICATES_TYPE_SINGLE_POLE",
+    "similarity_score": 0.8168,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_9_2524_2349.jpg",
+    "predicted_class": "WALL_MOUNTED_SWITCH_LETTER_INDICATES_TYPE_SINGLE_POLE",
+    "similarity_score": 0.7617,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_9_2526_2130.jpg",
+    "predicted_class": "WALL_MOUNTED_SWITCH_LETTER_INDICATES_TYPE_SINGLE_POLE",
+    "similarity_score": 0.77,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_9_2540_1812.jpg",
+    "predicted_class": "FIRE_ALARM_PANEL__ANNUNCIATOR_60_AFF",
+    "similarity_score": 0.6938,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_9_2542_1602.jpg",
+    "predicted_class": "WALL_MOUNTED_SWITCH_LETTER_INDICATES_TYPE_SINGLE_POLE",
+    "similarity_score": 0.7173,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_9_2601_2633.jpg",
+    "predicted_class": "WALL_MOUNTED_SWITCH_LETTER_INDICATES_TYPE_SINGLE_POLE",
+    "similarity_score": 0.8196,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_9_261_2152.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.6349,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_9_265_3043.jpg",
+    "predicted_class": "FIRE_ALARM_PANEL__ANNUNCIATOR_60_AFF",
+    "similarity_score": 0.8215,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_9_3065_5135.jpg",
+    "predicted_class": "WALL_MOUNTED_SWITCH_LETTER_INDICATES_TYPE_SINGLE_POLE",
+    "similarity_score": 0.7653,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_9_3067_4646.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.904,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_9_3067_5103.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.8532,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_9_3290_3992.jpg",
+    "predicted_class": "FIRE_ALARM_PANEL__ANNUNCIATOR_60_AFF",
+    "similarity_score": 0.6927,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_9_3295_6219.jpg",
+    "predicted_class": "FIRE_ALARM_PANEL__ANNUNCIATOR_60_AFF",
+    "similarity_score": 0.7357,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_9_3342_3992.jpg",
+    "predicted_class": "WALL_MOUNTED_SWITCH_LETTER_INDICATES_TYPE_SINGLE_POLE",
+    "similarity_score": 0.6032,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_9_3626_547.jpg",
+    "predicted_class": "ILLUMINED_EXIT_SIGN__EMERGENCY_LIGHT_COMBO_WALL__CEILING",
+    "similarity_score": 0.7975,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_9_3705_4319.jpg",
+    "predicted_class": "WALL_MOUNTED_SWITCH_LETTER_INDICATES_TYPE_SINGLE_POLE",
+    "similarity_score": 0.8511,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_9_3770_4659.jpg",
+    "predicted_class": "WALL_MOUNT_JUNCTION_BOX___18_AFF_UNO_OR_CABINET_MOUNT_IUNCTION_Rox",
+    "similarity_score": 0.4948,
+    "status": "\u274c REJECTED"
+  },
+  {
+    "file": "page_9_3820_962.jpg",
+    "predicted_class": "WALL_MOUNTED_SWITCH_LETTER_INDICATES_TYPE_SINGLE_POLE",
+    "similarity_score": 0.7604,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_9_3892_4188.jpg",
+    "predicted_class": "WALL_MOUNTED_SWITCH_LETTER_INDICATES_TYPE_SINGLE_POLE",
+    "similarity_score": 0.6128,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_9_3894_3988.jpg",
+    "predicted_class": "WALL_MOUNTED_SWITCH_LETTER_INDICATES_TYPE_SINGLE_POLE",
+    "similarity_score": 0.6543,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_9_3910_960.jpg",
+    "predicted_class": "WALL_MOUNTED_SWITCH_LETTER_INDICATES_TYPE_SINGLE_POLE",
+    "similarity_score": 0.7724,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_9_4595_721.jpg",
+    "predicted_class": "TRANSFORMER",
+    "similarity_score": 0.7393,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_9_5386_5491.jpg",
+    "predicted_class": "TRANSFORMER",
+    "similarity_score": 0.8287,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_9_5395_3999.jpg",
+    "predicted_class": "FIRE_ALARM_PANEL__ANNUNCIATOR_60_AFF",
+    "similarity_score": 0.6414,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_9_5407_5063.jpg",
+    "predicted_class": "FIRE_ALARM_PANEL__ANNUNCIATOR_60_AFF",
+    "similarity_score": 0.6153,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_9_5596_2574.jpg",
+    "predicted_class": "EXTERIOR_REMOTE_EGRESS_HEAD",
+    "similarity_score": 0.4907,
+    "status": "\u274c REJECTED"
+  },
+  {
+    "file": "page_9_5639_2574.jpg",
+    "predicted_class": "WALL_MOUNTED_SWITCH_LETTER_INDICATES_TYPE_SINGLE_POLE",
+    "similarity_score": 0.7656,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_9_5702_1731.jpg",
+    "predicted_class": "WALL_MOUNTED_SWITCH_LETTER_INDICATES_TYPE_SINGLE_POLE",
+    "similarity_score": 0.7143,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_9_5887_2400.jpg",
+    "predicted_class": "WALL_MOUNTED_SWITCH_LETTER_INDICATES_TYPE_SINGLE_POLE",
+    "similarity_score": 0.7527,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_9_7386_4360.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.6906,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_9_7386_4819.jpg",
+    "predicted_class": "WALL_MOUNTED_SWITCH_LETTER_INDICATES_TYPE_SINGLE_POLE",
+    "similarity_score": 0.655,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_9_7422_4822.jpg",
+    "predicted_class": "WALL_MOUNTED_SWITCH_LETTER_INDICATES_TYPE_SINGLE_POLE",
+    "similarity_score": 0.7275,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_9_7564_4991.jpg",
+    "predicted_class": "WALL_MOUNTED_SWITCH_LETTER_INDICATES_TYPE_SINGLE_POLE",
+    "similarity_score": 0.8585,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_9_7942_4819.jpg",
+    "predicted_class": "WALL_MOUNTED_SWITCH_LETTER_INDICATES_TYPE_SINGLE_POLE",
+    "similarity_score": 0.6787,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_9_8089_4100.jpg",
+    "predicted_class": "FIRE_ALARM_PANEL__ANNUNCIATOR_60_AFF",
+    "similarity_score": 0.6257,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_9_8089_4445.jpg",
+    "predicted_class": "FIRE_ALARM_PANEL__ANNUNCIATOR_60_AFF",
+    "similarity_score": 0.5722,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_9_8096_676.jpg",
+    "predicted_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+    "similarity_score": 0.7423,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_9_8116_867.jpg",
+    "predicted_class": "WALL_MOUNTED_SWITCH_LETTER_INDICATES_TYPE_SINGLE_POLE",
+    "similarity_score": 0.688,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_9_8150_674.jpg",
+    "predicted_class": "WALL_MOUNTED_SWITCH_LETTER_INDICATES_TYPE_SINGLE_POLE",
+    "similarity_score": 0.7582,
+    "status": "\u2705 VERIFIED"
+  },
+  {
+    "file": "page_9_8206_4360.jpg",
+    "predicted_class": "FIRE_ALARM_PANEL__ANNUNCIATOR_60_AFF",
+    "similarity_score": 0.7469,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_9_8242_676.jpg",
+    "predicted_class": "ILLUMINED_EXIT_SIGN__EMERGENCY_LIGHT_COMBO_WALL__CEILING",
+    "similarity_score": 0.7229,
+    "status": "\ud83d\udfe1 LOW-CONF"
+  },
+  {
+    "file": "page_9_9119_6231.jpg",
+    "predicted_class": "FIRE_ALARM_PANEL__ANNUNCIATOR_60_AFF",
+    "similarity_score": 0.8114,
+    "status": "\u2705 VERIFIED"
+  }
+]

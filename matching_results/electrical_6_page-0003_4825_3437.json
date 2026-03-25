@@ -1,0 +1,17 @@
+{
+  "crop_id": "electrical_6_page-0003_4825_3437",
+  "image_name": "electrical_6_page-0003.jpg",
+  "yolo_label": "Lightning Fixture",
+  "matched_class": "DATA_OR_TELEPHONE_OUTLET",
+  "final_label": "DATA_OR_TELEPHONE_OUTLET",
+  "status": "verified",
+  "best_score": 0.5603,
+  "variant_used": "binary",
+  "bbox": [
+    4808,
+    3323,
+    4843,
+    3552
+  ],
+  "yolo_conf": 0.012030106037855148
+}

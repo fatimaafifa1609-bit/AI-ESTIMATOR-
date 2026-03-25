@@ -1,4 +1,16 @@
-inputs: assets/demo/layout_detection
+# inputs: assets/demo/layout_detection
+# outputs: outputs/layout_detection
+# tasks:
+#   layout_detection:
+#     model: layout_detection_yolo
+#     model_config:
+#       img_size: 1024
+#       conf_thres: 0.25
+#       iou_thres: 0.45
+#       model_path: models/Layout/YOLO/doclayout_yolo_ft.pt
+#       visualize: True
+
+inputs: C:\Users\Yolo1\PDF-Extract-Kit\assets\demo\converted_images
 outputs: outputs/layout_detection
 tasks:
   layout_detection:
@@ -7,5 +19,6 @@ tasks:
       img_size: 1024
       conf_thres: 0.25
       iou_thres: 0.45
-      model_path: models/Layout/YOLO/doclayout_yolo_ft.pt
+      model_path: C:\Users\Yolo1\PDF-Extract-Kit\pdf-extract-kit-1.0\models\Layout\YOLO\doclayout_yolo_ft.pt
       visualize: True
+      save_json: True

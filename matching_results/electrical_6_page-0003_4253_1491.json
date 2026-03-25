@@ -1,0 +1,17 @@
+{
+  "crop_id": "electrical_6_page-0003_4253_1491",
+  "image_name": "electrical_6_page-0003.jpg",
+  "yolo_label": "Wall Switch",
+  "matched_class": "EMERGENCY",
+  "final_label": "EMERGENCY",
+  "status": "low_conf",
+  "best_score": 0.5293,
+  "variant_used": "clahe",
+  "bbox": [
+    4247,
+    1484,
+    4258,
+    1497
+  ],
+  "yolo_conf": 0.016453715041279793
+}

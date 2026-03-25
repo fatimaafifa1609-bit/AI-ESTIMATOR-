@@ -1,0 +1,17 @@
+{
+  "crop_id": "electrical_6_page-0003_2014_2448",
+  "image_name": "electrical_6_page-0003.jpg",
+  "yolo_label": "Quad Receptacle",
+  "matched_class": "WALL_MOUNT_JUNCTION_BOX___18_AFF_UNO_OR_CABINET_MOUNT_IUNCTION_Rox",
+  "final_label": "WALL_MOUNT_JUNCTION_BOX___18_AFF_UNO_OR_CABINET_MOUNT_IUNCTION_Rox",
+  "status": "verified",
+  "best_score": 0.5528,
+  "variant_used": "gray",
+  "bbox": [
+    2006,
+    2436,
+    2022,
+    2459
+  ],
+  "yolo_conf": 0.01006852462887764
+}

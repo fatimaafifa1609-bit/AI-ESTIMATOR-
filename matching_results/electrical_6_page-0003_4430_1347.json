@@ -1,0 +1,17 @@
+{
+  "crop_id": "electrical_6_page-0003_4430_1347",
+  "image_name": "electrical_6_page-0003.jpg",
+  "yolo_label": "Lightning Fixture",
+  "matched_class": "LIGHTING_FIXTURE",
+  "final_label": "LIGHTING_FIXTURE",
+  "status": "verified",
+  "best_score": 0.6268,
+  "variant_used": "gray",
+  "bbox": [
+    4416,
+    1336,
+    4443,
+    1359
+  ],
+  "yolo_conf": 0.1826154887676239
+}

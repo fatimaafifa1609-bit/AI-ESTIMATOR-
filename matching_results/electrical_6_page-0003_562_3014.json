@@ -1,0 +1,17 @@
+{
+  "crop_id": "electrical_6_page-0003_562_3014",
+  "image_name": "electrical_6_page-0003.jpg",
+  "yolo_label": "Duplex Receptacle",
+  "matched_class": "LIGHTING_FIXTURE",
+  "final_label": "LIGHTING_FIXTURE",
+  "status": "verified",
+  "best_score": 0.7133,
+  "variant_used": "clahe",
+  "bbox": [
+    538,
+    3005,
+    586,
+    3022
+  ],
+  "yolo_conf": 0.013412781059741974
+}

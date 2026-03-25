@@ -1,0 +1,17 @@
+{
+  "crop_id": "electrical_6_page-0003_1217_1364",
+  "image_name": "electrical_6_page-0003.jpg",
+  "yolo_label": "Motor",
+  "matched_class": "DATA_OR_TELEPHONE_OUTLET",
+  "final_label": "DATA_OR_TELEPHONE_OUTLET",
+  "status": "low_conf",
+  "best_score": 0.5254,
+  "variant_used": "clahe",
+  "bbox": [
+    1201,
+    1336,
+    1233,
+    1391
+  ],
+  "yolo_conf": 0.010169998742640018
+}

@@ -1,0 +1,17 @@
+{
+  "crop_id": "electrical_6_page-0003_4182_1661",
+  "image_name": "electrical_6_page-0003.jpg",
+  "yolo_label": "Lightning Fixture",
+  "matched_class": "MOTOR_CONNECTION",
+  "final_label": "MOTOR_CONNECTION",
+  "status": "verified",
+  "best_score": 0.5819,
+  "variant_used": "binary",
+  "bbox": [
+    4170,
+    1649,
+    4194,
+    1673
+  ],
+  "yolo_conf": 0.2903980314731598
+}

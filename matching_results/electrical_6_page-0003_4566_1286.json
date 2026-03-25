@@ -1,0 +1,17 @@
+{
+  "crop_id": "electrical_6_page-0003_4566_1286",
+  "image_name": "electrical_6_page-0003.jpg",
+  "yolo_label": "Disconnect Switch",
+  "matched_class": "SAFETY_SWITCH_POLES_NOTED_F_INDICATES_Ocd_07C_ONOtD",
+  "final_label": "SAFETY_SWITCH_POLES_NOTED_F_INDICATES_Ocd_07C_ONOtD",
+  "status": "verified",
+  "best_score": 0.6099,
+  "variant_used": "binary",
+  "bbox": [
+    4410,
+    1221,
+    4722,
+    1352
+  ],
+  "yolo_conf": 0.03142273426055908
+}

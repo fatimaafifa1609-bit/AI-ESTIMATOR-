@@ -1,0 +1,17 @@
+{
+  "crop_id": "electrical_6_page-0003_1872_1940",
+  "image_name": "electrical_6_page-0003.jpg",
+  "yolo_label": "Disconnect Switch",
+  "matched_class": "EMERGENCY",
+  "final_label": "EMERGENCY",
+  "status": "verified",
+  "best_score": 0.6361,
+  "variant_used": "gray",
+  "bbox": [
+    1804,
+    1916,
+    1939,
+    1965
+  ],
+  "yolo_conf": 0.010531401261687279
+}

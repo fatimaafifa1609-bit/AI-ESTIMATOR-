@@ -1,0 +1,17 @@
+{
+  "crop_id": "electrical_6_page-0003_739_1303",
+  "image_name": "electrical_6_page-0003.jpg",
+  "yolo_label": "Duplex Receptacle",
+  "matched_class": "MOTOR_CONNECTION",
+  "final_label": "MOTOR_CONNECTION",
+  "status": "low_conf",
+  "best_score": 0.4987,
+  "variant_used": "binary",
+  "bbox": [
+    729,
+    1255,
+    750,
+    1351
+  ],
+  "yolo_conf": 0.010381865315139294
+}

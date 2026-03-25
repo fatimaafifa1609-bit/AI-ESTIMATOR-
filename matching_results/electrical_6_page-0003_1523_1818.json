@@ -1,0 +1,17 @@
+{
+  "crop_id": "electrical_6_page-0003_1523_1818",
+  "image_name": "electrical_6_page-0003.jpg",
+  "yolo_label": "special outlet",
+  "matched_class": "WALL_MOUNTED_SWITCH_LETTER_INDICATES_TYPE_SINGLE_POLE",
+  "final_label": "WALL_MOUNTED_SWITCH_LETTER_INDICATES_TYPE_SINGLE_POLE",
+  "status": "verified",
+  "best_score": 0.7691,
+  "variant_used": "binary",
+  "bbox": [
+    1512,
+    1805,
+    1535,
+    1832
+  ],
+  "yolo_conf": 0.013303968124091625
+}

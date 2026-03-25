@@ -1,0 +1,17 @@
+{
+  "crop_id": "electrical_6_page-0003_4233_1845",
+  "image_name": "electrical_6_page-0003.jpg",
+  "yolo_label": "Emergency Lighting Fixtures",
+  "matched_class": "RECESSED_DOWNLIGHT_FIXTURE",
+  "final_label": "RECESSED_DOWNLIGHT_FIXTURE",
+  "status": "verified",
+  "best_score": 0.6087,
+  "variant_used": "gray",
+  "bbox": [
+    4223,
+    1832,
+    4243,
+    1858
+  ],
+  "yolo_conf": 0.0224621519446373
+}

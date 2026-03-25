@@ -1,0 +1,17 @@
+{
+  "crop_id": "electrical_6_page-0003_591_780",
+  "image_name": "electrical_6_page-0003.jpg",
+  "yolo_label": "Duplex Receptacle",
+  "matched_class": "WALL_MOUNTED_SWITCH_LETTER_INDICATES_TYPE_SINGLE_POLE",
+  "final_label": "WALL_MOUNTED_SWITCH_LETTER_INDICATES_TYPE_SINGLE_POLE",
+  "status": "verified",
+  "best_score": 0.8442,
+  "variant_used": "clahe",
+  "bbox": [
+    579,
+    770,
+    603,
+    790
+  ],
+  "yolo_conf": 0.032057370990514755
+}

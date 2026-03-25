@@ -1,0 +1,17 @@
+{
+  "crop_id": "electrical_6_page-0003_3148_3066",
+  "image_name": "electrical_6_page-0003.jpg",
+  "yolo_label": "Roll Up Door Push Button",
+  "matched_class": "WALL_MOUNT_JUNCTION_BOX___18_AFF_UNO_OR_CABINET_MOUNT_IUNCTION_Rox",
+  "final_label": "WALL_MOUNT_JUNCTION_BOX___18_AFF_UNO_OR_CABINET_MOUNT_IUNCTION_Rox",
+  "status": "verified",
+  "best_score": 0.5595,
+  "variant_used": "gray",
+  "bbox": [
+    3142,
+    3054,
+    3154,
+    3079
+  ],
+  "yolo_conf": 0.043433718383312225
+}

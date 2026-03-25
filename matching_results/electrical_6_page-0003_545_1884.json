@@ -1,0 +1,17 @@
+{
+  "crop_id": "electrical_6_page-0003_545_1884",
+  "image_name": "electrical_6_page-0003.jpg",
+  "yolo_label": "Duplex Receptacle",
+  "matched_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+  "final_label": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+  "status": "low_conf",
+  "best_score": 0.4349,
+  "variant_used": "gray",
+  "bbox": [
+    540,
+    1868,
+    551,
+    1900
+  ],
+  "yolo_conf": 0.07118677347898483
+}

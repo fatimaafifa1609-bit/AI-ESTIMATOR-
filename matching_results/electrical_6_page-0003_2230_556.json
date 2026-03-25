@@ -1,0 +1,17 @@
+{
+  "crop_id": "electrical_6_page-0003_2230_556",
+  "image_name": "electrical_6_page-0003.jpg",
+  "yolo_label": "Lightning Fixture",
+  "matched_class": "2X4_LED_LAY_IN",
+  "final_label": "2X4_LED_LAY_IN",
+  "status": "verified",
+  "best_score": 0.8797,
+  "variant_used": "gray",
+  "bbox": [
+    2214,
+    541,
+    2246,
+    571
+  ],
+  "yolo_conf": 0.010739604942500591
+}

@@ -1,0 +1,17 @@
+{
+  "crop_id": "electrical_6_page-0003_2219_1032",
+  "image_name": "electrical_6_page-0003.jpg",
+  "yolo_label": "Wall Switch",
+  "matched_class": "WALL_MOUNTED_SWITCH_LETTER_INDICATES_TYPE_SINGLE_POLE",
+  "final_label": "WALL_MOUNTED_SWITCH_LETTER_INDICATES_TYPE_SINGLE_POLE",
+  "status": "verified",
+  "best_score": 0.9678,
+  "variant_used": "clahe",
+  "bbox": [
+    2212,
+    1019,
+    2227,
+    1044
+  ],
+  "yolo_conf": 0.013120308518409729
+}

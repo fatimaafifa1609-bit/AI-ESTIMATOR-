@@ -1,0 +1,17 @@
+{
+  "crop_id": "electrical_6_page-0003_1890_2728",
+  "image_name": "electrical_6_page-0003.jpg",
+  "yolo_label": "Floor Mounted Duplex Receptacle",
+  "matched_class": "WALL_MOUNT_JUNCTION_BOX___18_AFF_UNO_OR_CABINET_MOUNT_IUNCTION_Rox",
+  "final_label": "WALL_MOUNT_JUNCTION_BOX___18_AFF_UNO_OR_CABINET_MOUNT_IUNCTION_Rox",
+  "status": "low_conf",
+  "best_score": 0.4213,
+  "variant_used": "binary",
+  "bbox": [
+    1865,
+    2721,
+    1914,
+    2735
+  ],
+  "yolo_conf": 0.04765510559082031
+}

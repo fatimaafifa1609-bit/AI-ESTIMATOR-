@@ -1,0 +1,17 @@
+{
+  "crop_id": "electrical_6_page-0003_532_2538",
+  "image_name": "electrical_6_page-0003.jpg",
+  "yolo_label": "Disconnect Switch",
+  "matched_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+  "final_label": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+  "status": "low_conf",
+  "best_score": 0.5356,
+  "variant_used": "gray",
+  "bbox": [
+    481,
+    2525,
+    584,
+    2552
+  ],
+  "yolo_conf": 0.014608880504965782
+}

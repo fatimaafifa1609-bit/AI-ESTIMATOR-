@@ -1,0 +1,17 @@
+{
+  "crop_id": "electrical_6_page-0003_4330_1228",
+  "image_name": "electrical_6_page-0003.jpg",
+  "yolo_label": "Disc Refreg",
+  "matched_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+  "final_label": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+  "status": "verified",
+  "best_score": 0.6036,
+  "variant_used": "binary",
+  "bbox": [
+    4305,
+    1195,
+    4355,
+    1261
+  ],
+  "yolo_conf": 0.026595106348395348
+}

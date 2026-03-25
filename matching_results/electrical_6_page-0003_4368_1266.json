@@ -1,0 +1,17 @@
+{
+  "crop_id": "electrical_6_page-0003_4368_1266",
+  "image_name": "electrical_6_page-0003.jpg",
+  "yolo_label": "Duplex Receptacle",
+  "matched_class": "WALL_MOUNT_JUNCTION_BOX___18_AFF_UNO_OR_CABINET_MOUNT_IUNCTION_Rox",
+  "final_label": "WALL_MOUNT_JUNCTION_BOX___18_AFF_UNO_OR_CABINET_MOUNT_IUNCTION_Rox",
+  "status": "low_conf",
+  "best_score": 0.4816,
+  "variant_used": "clahe",
+  "bbox": [
+    4359,
+    1251,
+    4376,
+    1282
+  ],
+  "yolo_conf": 0.01195161696523428
+}

@@ -1,0 +1,17 @@
+{
+  "crop_id": "electrical_6_page-0003_1218_1342",
+  "image_name": "electrical_6_page-0003.jpg",
+  "yolo_label": "Duct Somke Detector",
+  "matched_class": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+  "final_label": "CEILING_MOUNTED_DUPLEX_RECEPTACLE",
+  "status": "low_conf",
+  "best_score": 0.5383,
+  "variant_used": "binary",
+  "bbox": [
+    1201,
+    1332,
+    1235,
+    1352
+  ],
+  "yolo_conf": 0.03046656772494316
+}

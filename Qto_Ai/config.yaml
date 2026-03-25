@@ -1,0 +1,40 @@
+paths:
+  model_weights: "best (1).pt"
+  dino_weights: "dinov_10_finetuned.pth"
+  augmented_db: "augmented_db"
+  input_pdf_folder: "input_pdfs"
+  converted_images: "assets/demo/converted_images"
+  detection_output: "sahi_nms_clean_results"
+  annotated_output: "annotated_2_output"
+  results_folder: "matching_results"
+  upscaled_crops: "upscaled_crops"
+  embeddings_cache: "embeddings_cache"
+  final_csv: "quantity_takeoff_final.csv"
+  raw_detections: "raw_detections.json"
+
+detection:
+  conf_threshold: 0.01
+  nms_threshold: 0.10
+  tile_size: 640
+  overlap: 0.2
+  max_dimension: 4600
+  min_scale: 2.0
+
+verification:
+  sim_threshold: 0.55
+  low_threshold: 0.38
+  target_size: 224
+  context_margin: 20
+  top_k: 5
+
+pdf_conversion:
+  vector_scale: 4
+  raster_scale: 2
+
+training:
+  epochs: 40
+  batch_size: 64
+  lr: 0.00005
+  warmup_epochs: 3
+  temperature: 0.10
+  unfreeze_last: 4

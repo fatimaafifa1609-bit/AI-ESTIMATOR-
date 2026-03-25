@@ -1,0 +1,17 @@
+{
+  "crop_id": "electrical_6_page-0003_618_2324",
+  "image_name": "electrical_6_page-0003.jpg",
+  "yolo_label": "Disconnect Switch",
+  "matched_class": "DATA_OR_TELEPHONE_OUTLET",
+  "final_label": "DATA_OR_TELEPHONE_OUTLET",
+  "status": "low_conf",
+  "best_score": 0.541,
+  "variant_used": "clahe",
+  "bbox": [
+    601,
+    2283,
+    636,
+    2366
+  ],
+  "yolo_conf": 0.03041529655456543
+}

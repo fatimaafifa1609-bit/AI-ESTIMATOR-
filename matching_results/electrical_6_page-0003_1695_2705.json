@@ -1,0 +1,17 @@
+{
+  "crop_id": "electrical_6_page-0003_1695_2705",
+  "image_name": "electrical_6_page-0003.jpg",
+  "yolo_label": "Lightning Fixture",
+  "matched_class": "DUPLEX_RECEPTACLE_18_AFF_UNO",
+  "final_label": "DUPLEX_RECEPTACLE_18_AFF_UNO",
+  "status": "verified",
+  "best_score": 0.623,
+  "variant_used": "binary",
+  "bbox": [
+    1663,
+    2681,
+    1726,
+    2728
+  ],
+  "yolo_conf": 0.3241831660270691
+}
